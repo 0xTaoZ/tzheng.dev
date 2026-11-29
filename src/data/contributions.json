@@ -1,20 +1,13 @@
 {
-  "verifiedAt": "2026-11-03",
-  "openCount": 13,
+  "verifiedAt": "2026-11-28",
+  "openCount": 11,
   "open": [
     {
-      "repository": "prowler-cloud/prowler",
-      "number": 12982,
-      "title": "fix(alibabacloud): detect ECS security group rules open to ::/0",
-      "url": "https://github.com/prowler-cloud/prowler/pull/12982",
-      "openedAt": "2026-10-08"
-    },
-    {
-      "repository": "prowler-cloud/prowler",
-      "number": 12980,
-      "title": "fix(alibabacloud): read RDS whitelist from security_iplist",
-      "url": "https://github.com/prowler-cloud/prowler/pull/12980",
-      "openedAt": "2026-10-08"
+      "repository": "aws-cloudformation/cfn-lint",
+      "number": 5016,
+      "title": "fix: resolve escaped Fn::Sub literals",
+      "url": "https://github.com/aws-cloudformation/cfn-lint/pull/5016",
+      "openedAt": "2026-11-13"
     },
     {
       "repository": "certtools/intelmq",
@@ -59,13 +52,6 @@
       "openedAt": "2026-09-29"
     },
     {
-      "repository": "prowler-cloud/prowler",
-      "number": 12902,
-      "title": "fix(sdk): skip M365 outbound preset policies",
-      "url": "https://github.com/prowler-cloud/prowler/pull/12902",
-      "openedAt": "2026-09-29"
-    },
-    {
       "repository": "Yelp/detect-secrets",
       "number": 974,
       "title": "Include py.typed in source distribution manifest",
@@ -96,112 +82,31 @@
   ],
   "repositories": {
     "aquasecurity/trivy": {
-      "stars": 38935
+      "stars": 39859
     },
     "prowler-cloud/prowler": {
-      "stars": 15160
+      "stars": 15345
     },
     "pyinfra-dev/pyinfra": {
-      "stars": 6068
+      "stars": 6128
     },
     "ansible/ansible-lint": {
-      "stars": 3932
+      "stars": 3940
     },
     "aws-cloudformation/cfn-lint": {
-      "stars": 2646
+      "stars": 2643
     },
     "trailofbits/graphtage": {
-      "stars": 2494
+      "stars": 2495
     },
     "DataDog/guarddog": {
-      "stars": 1241
+      "stars": 1274
+    },
+    "aws-cloudformation/resource-provider-enhanced-schemas": {
+      "stars": 3
     }
   },
   "calendar": [
-    {
-      "date": "2025-11-02",
-      "count": 0
-    },
-    {
-      "date": "2025-11-03",
-      "count": 0
-    },
-    {
-      "date": "2025-11-04",
-      "count": 0
-    },
-    {
-      "date": "2025-11-05",
-      "count": 0
-    },
-    {
-      "date": "2025-11-06",
-      "count": 0
-    },
-    {
-      "date": "2025-11-07",
-      "count": 0
-    },
-    {
-      "date": "2025-11-08",
-      "count": 0
-    },
-    {
-      "date": "2025-11-09",
-      "count": 0
-    },
-    {
-      "date": "2025-11-10",
-      "count": 0
-    },
-    {
-      "date": "2025-11-11",
-      "count": 0
-    },
-    {
-      "date": "2025-11-12",
-      "count": 0
-    },
-    {
-      "date": "2025-11-13",
-      "count": 0
-    },
-    {
-      "date": "2025-11-14",
-      "count": 0
-    },
-    {
-      "date": "2025-11-15",
-      "count": 0
-    },
-    {
-      "date": "2025-11-16",
-      "count": 0
-    },
-    {
-      "date": "2025-11-17",
-      "count": 0
-    },
-    {
-      "date": "2025-11-18",
-      "count": 0
-    },
-    {
-      "date": "2025-11-19",
-      "count": 0
-    },
-    {
-      "date": "2025-11-20",
-      "count": 2
-    },
-    {
-      "date": "2025-11-21",
-      "count": 0
-    },
-    {
-      "date": "2025-11-22",
-      "count": 0
-    },
     {
       "date": "2025-11-23",
       "count": 0
@@ -1072,7 +977,7 @@
     },
     {
       "date": "2026-06-28",
-      "count": 15
+      "count": 14
     },
     {
       "date": "2026-06-29",
@@ -1480,11 +1385,11 @@
     },
     {
       "date": "2026-10-08",
-      "count": 16
+      "count": 33
     },
     {
       "date": "2026-10-09",
-      "count": 1
+      "count": 7
     },
     {
       "date": "2026-10-10",
@@ -1584,10 +1489,145 @@
     },
     {
       "date": "2026-11-03",
+      "count": 10
+    },
+    {
+      "date": "2026-11-04",
+      "count": 2
+    },
+    {
+      "date": "2026-11-05",
+      "count": 2
+    },
+    {
+      "date": "2026-11-06",
+      "count": 0
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 3
+    },
+    {
+      "date": "2026-11-09",
+      "count": 2
+    },
+    {
+      "date": "2026-11-10",
+      "count": 1
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
       "count": 4
+    },
+    {
+      "date": "2026-11-13",
+      "count": 5
+    },
+    {
+      "date": "2026-11-14",
+      "count": 1
+    },
+    {
+      "date": "2026-11-15",
+      "count": 0
+    },
+    {
+      "date": "2026-11-16",
+      "count": 0
+    },
+    {
+      "date": "2026-11-17",
+      "count": 1
+    },
+    {
+      "date": "2026-11-18",
+      "count": 0
+    },
+    {
+      "date": "2026-11-19",
+      "count": 1
+    },
+    {
+      "date": "2026-11-20",
+      "count": 0
+    },
+    {
+      "date": "2026-11-21",
+      "count": 0
+    },
+    {
+      "date": "2026-11-22",
+      "count": 0
+    },
+    {
+      "date": "2026-11-23",
+      "count": 2
+    },
+    {
+      "date": "2026-11-24",
+      "count": 0
+    },
+    {
+      "date": "2026-11-25",
+      "count": 3
+    },
+    {
+      "date": "2026-11-26",
+      "count": 59
+    },
+    {
+      "date": "2026-11-27",
+      "count": 46
+    },
+    {
+      "date": "2026-11-28",
+      "count": 9
     }
   ],
   "merged": [
+    {
+      "repository": "prowler-cloud/prowler",
+      "number": 12980,
+      "title": "fix(alibabacloud): read RDS whitelist from security_iplist",
+      "url": "https://github.com/prowler-cloud/prowler/pull/12980",
+      "mergedAt": "2026-11-23"
+    },
+    {
+      "repository": "prowler-cloud/prowler",
+      "number": 12982,
+      "title": "fix(alibabacloud): detect ECS security group rules open to ::/0",
+      "url": "https://github.com/prowler-cloud/prowler/pull/12982",
+      "mergedAt": "2026-11-23"
+    },
+    {
+      "repository": "prowler-cloud/prowler",
+      "number": 12902,
+      "title": "fix(sdk): skip M365 outbound preset policies",
+      "url": "https://github.com/prowler-cloud/prowler/pull/12902",
+      "mergedAt": "2026-11-23"
+    },
+    {
+      "repository": "aws-cloudformation/resource-provider-enhanced-schemas",
+      "number": 92,
+      "title": "test: guard ARN partitions in assembled schemas",
+      "url": "https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/92",
+      "mergedAt": "2026-11-18"
+    },
+    {
+      "repository": "aws-cloudformation/resource-provider-enhanced-schemas",
+      "number": 93,
+      "title": "fix: widen noncommercial AWS partition patterns",
+      "url": "https://github.com/aws-cloudformation/resource-provider-enhanced-schemas/pull/93",
+      "mergedAt": "2026-11-18"
+    },
     {
       "repository": "aws-cloudformation/cfn-lint",
       "number": 4745,
