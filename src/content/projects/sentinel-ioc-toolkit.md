@@ -6,7 +6,7 @@ status: "learning"
 type: "Indicator extraction"
 featured: false
 priority: 4
-homepageOrder: 4
+homepageOrder: 5
 homepageFacts:
   - label: "Extraction"
     text: "Defanged URLs, IPs, domains, hashes, email and CVE IDs."

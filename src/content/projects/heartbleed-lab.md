@@ -6,7 +6,7 @@ status: "active"
 type: "Vulnerability reproduction"
 featured: false
 priority: 6
-homepageOrder: 5
+homepageOrder: 6
 homepageFacts:
   - label: "Setup"
     text: "OpenSSL 1.0.1f target and 1.0.1g control, both built from source."

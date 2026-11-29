@@ -6,7 +6,7 @@ status: "security"
 type: "Cloud investigation"
 featured: true
 priority: 1
-homepageOrder: 1
+homepageOrder: 2
 homepageFacts:
   - label: "Input"
     text: "Local CloudTrail JSON; no AWS credentials."

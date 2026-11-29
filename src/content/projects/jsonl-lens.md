@@ -6,7 +6,7 @@ status: "active"
 type: "Data inspection"
 featured: true
 priority: 2
-homepageOrder: 2
+homepageOrder: 3
 homepageFacts:
   - label: "Schema"
     text: "Missing values, nulls, scalar types and nested paths."

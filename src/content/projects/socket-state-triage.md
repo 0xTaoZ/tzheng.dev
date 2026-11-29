@@ -6,7 +6,7 @@ status: "active"
 type: "Linux socket review"
 featured: false
 priority: 3
-homepageOrder: 3
+homepageOrder: 4
 homepageFacts:
   - label: "Parser"
     text: "C implementation with explicit wildcard-address handling."
