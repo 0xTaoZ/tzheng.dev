@@ -3,7 +3,7 @@ import SectionHeader from "./SectionHeader.astro";
 import ContributionBoard from "../ContributionBoard.astro";
 import CaseStory from "./CaseStory.astro";
 import Skyline from "./Skyline.astro";
-import { disclosures } from "../../data/disclosures";
+import { disclosures, research } from "../../data/disclosures";
 ---
 
 <section id="contributions" class="section">
@@ -26,6 +26,7 @@ import { disclosures } from "../../data/disclosures";
         <div>
           <p class="disclosure-text">{item.summary}</p>
           <p class="disclosure-status">{item.status}</p>
+          <p class="disclosure-status">{research.summary} {research.policy}</p>
         </div>
       </article>
     ))}

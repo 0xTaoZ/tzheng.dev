@@ -13,7 +13,7 @@ import {
   upstreamRepositories,
 } from "../lib/contributions";
 import { entrySlug, formatDate } from "../lib/content";
-import { disclosures } from "../data/disclosures";
+import { disclosures, research } from "../data/disclosures";
 const repositoryGroups = upstreamRepositories.map((repository) => ({
   ...repository,
   prs: mergedPRs
@@ -73,6 +73,12 @@ const schema = {
         <p>{item.status}</p>
       </section>
     ))}
+
+    <section id="security-research" class="disclosure-record">
+      <h2>Security research</h2>
+      <p>{research.summary}</p>
+      <p>{research.policy}</p>
+    </section>
 
     <div class="contrib-columns">
       <section id="why" class="contrib-why">
