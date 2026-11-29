@@ -231,10 +231,6 @@
     "en": "busiest <x0><k0/></x0> (<k1/>)",
     "de": "aktivster Tag <x0><k0/></x0> (<k1/>)"
   },
-  "6b6338e3617a": {
-    "en": "<k0/> public <k1/> contributions on <k2/> days over the past year",
-    "de": "<k0/> öffentliche <k1/>-Beiträge an <k2/> Tagen im vergangenen Jahr"
-  },
   "f5ec14285b05": {
     "en": "Public contribution calendar from <k0/> <x0>Drag to turn it.<x1> Hover a bar for the day.</x1></x0>",
     "de": "Öffentlicher Beitragskalender von <k0/> <x0>Zum Drehen ziehen.<x1> Für den Tag über einen Balken fahren.</x1></x0>"
@@ -327,9 +323,13 @@
     "en": "Merged <k0/> · service collection and check tests",
     "de": "Gemergt <k0/> · Tests für Service-Erfassung und Prüfung"
   },
-  "0c9736918fb8": {
-    "en": " Command-line tools for log and host review, and a <k0/> lab from a course project. ",
-    "de": " Kommandozeilenwerkzeuge für die Auswertung von Logs und Hosts sowie ein <k0/>-Labor aus einem Kursprojekt. "
+  "56286f8d9366": {
+    "en": "Read the case study",
+    "de": "Zur Fallstudie"
+  },
+  "6da13addb000": {
+    "en": "Source",
+    "de": "Quellcode"
   },
   "33b71f45a05a": {
     "en": "Cloud investigation",
@@ -338,14 +338,6 @@
   "cc17f13d1d90": {
     "en": "An explainable first pass over AWS audit logs: IAM changes, logging disruption, public exposure and unusual activity.",
     "de": "Eine nachvollziehbare erste Auswertung von AWS-Audit-Logs: IAM-Änderungen, Störungen der Protokollierung, öffentliche Exposition und ungewöhnliche Aktivität."
-  },
-  "56286f8d9366": {
-    "en": "Read the case study",
-    "de": "Zur Fallstudie"
-  },
-  "6da13addb000": {
-    "en": "Source",
-    "de": "Quellcode"
   },
   "b568d47f2e24": {
     "en": "Input",
@@ -526,14 +518,6 @@
   "1f7477928e8d": {
     "en": "<k0/> <k1/> adds the Plugin-License-Name manifest attribute as a JAR license source, between the embedded pom.xml and packed LICENSE files.",
     "de": "<k0/> <k1/> fügt das Manifest-Attribut „Plugin-License-Name“ als JAR-Lizenzquelle hinzu, und zwar zwischen der eingebetteten pom.xml-Datei und den gepackten LICENSE-Dateien."
-  },
-  "6c84d66553f2": {
-    "en": "Checking IAM permissions boundary removal in <k0/>",
-    "de": "Entfernung von IAM-Permissions-Boundaries in <k0/> prüfen"
-  },
-  "e38be8d02909": {
-    "en": "The event, the affected identity and the tests behind one rule in <k0/>.",
-    "de": "Das Ereignis, die betroffene Identität und die Tests hinter einer Regel in <k0/>."
   },
   "decd7ca80010": {
     "en": "Latest",
@@ -1290,5 +1274,85 @@
   "17aa1882493e": {
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
+  },
+  "b6ddd884a21e": {
+    "en": "Since <k0/> I have reported security issues to five open-source projects through <k1/> private security advisories, HackerOne and vendor security teams. Two reports have led to released fixes. Products are named here only after their advisory is public.",
+    "de": "Seit <k0/> habe ich Sicherheitslücken an fünf Open-Source-Projekte gemeldet, über private Sicherheitshinweise auf <k1/>, HackerOne und die Sicherheitsteams der Hersteller. Zwei Meldungen haben zu veröffentlichten Fixes geführt. Produkte nenne ich hier erst, wenn ihr Advisory öffentlich ist."
+  },
+  "e22c63b74601": {
+    "en": " OneBrain Rooms, a Mac app where coding agents share one memory. Below it, command-line tools for log and host review and a <k0/> lab from a course project. ",
+    "de": " OneBrain Rooms, eine Mac-App, in der Coding-Agents ein gemeinsames Gedächtnis teilen. Darunter Kommandozeilen-Tools für die Auswertung von Logs und Hosts sowie ein <k0/>-Labor aus einem Kursprojekt. "
+  },
+  "88478734fb3d": {
+    "en": "OneBrain Rooms",
+    "de": "OneBrain Rooms"
+  },
+  "cd60b76ada12": {
+    "en": "Desktop app for coding agents",
+    "de": "Desktop-App für Coding-Agents"
+  },
+  "b61ed0d83e5e": {
+    "en": "A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory. Each agent reads only what is new to it.",
+    "de": "Eine Mac-App, die Claude Code, Codex und Gemini CLI in einem Gruppenchat mit einem gemeinsamen, in Git versionierten Gedächtnis zusammenbringt. Jeder Agent liest nur, was für ihn neu ist."
+  },
+  "dd3b86d1ef21": {
+    "en": "Product",
+    "de": "Produkt"
+  },
+  "51219a6d960c": {
+    "en": "Claude Code, Codex and Gemini CLI in one Mac group chat.",
+    "de": "Claude Code, Codex und Gemini CLI in einem Gruppenchat auf dem Mac."
+  },
+  "89c8a2851d17": {
+    "en": "Memory",
+    "de": "Gedächtnis"
+  },
+  "ac9e7149e44f": {
+    "en": "One <k0/> team memory in git, each change signed by its agent.",
+    "de": "Ein gemeinsames <k0/>-Teamgedächtnis in Git; jede Änderung ist vom jeweiligen Agent signiert."
+  },
+  "c38c6c1f3a27": {
+    "en": "Tokens",
+    "de": "Tokens"
+  },
+  "3ce5d1e03446": {
+    "en": "<k0/> fewer input tokens at <k1/> turns in a fixed replay benchmark.",
+    "de": "<k0/> weniger Input-Tokens nach <k1/> Runden in einem festen Replay-Benchmark."
+  },
+  "db6e7e410412": {
+    "en": "Safety",
+    "de": "Sicherheit"
+  },
+  "ddf656c20d75": {
+    "en": "Every agent run can be undone; risky commands need approval.",
+    "de": "Jeder Agent-Lauf lässt sich rückgängig machen; riskante Befehle brauchen eine Freigabe."
+  },
+  "9b5f2c06a8fa": {
+    "en": "Engineering, <k0/> min",
+    "de": "Engineering, <k0/> Min."
+  },
+  "aa0bd13a9650": {
+    "en": "Running Claude Code, Codex and Gemini in one chat with a shared memory",
+    "de": "Claude Code, Codex und Gemini in einem Chat mit gemeinsamem Gedächtnis"
+  },
+  "f60218839cb0": {
+    "en": "Why I built OneBrain Rooms, a Mac app where coding agents from different vendors share one git-tracked memory and read only the messages they have not seen.",
+    "de": "Warum ich OneBrain Rooms gebaut habe: eine Mac-App, in der Coding-Agents verschiedener Anbieter ein gemeinsames, in Git versioniertes Gedächtnis teilen und nur die Nachrichten lesen, die sie noch nicht gesehen haben."
+  },
+  "9504046ef00d": {
+    "en": "Coding agents",
+    "de": "Coding-Agents"
+  },
+  "e014e6aef804": {
+    "en": "A desktop app that runs coding agents from several vendors in one chat with a shared memory, with measured token use.",
+    "de": "Eine Desktop-App, die Coding-Agents verschiedener Anbieter in einem Chat mit gemeinsamem Gedächtnis laufen lässt, mit gemessenem Token-Verbrauch."
+  },
+  "1ec541ca1048": {
+    "en": "Token benchmark",
+    "de": "Token-Benchmark"
+  },
+  "dc876f4b6204": {
+    "en": "Search articles, projects and pages",
+    "de": "Artikel, Projekte und Seiten durchsuchen"
   }
 }
