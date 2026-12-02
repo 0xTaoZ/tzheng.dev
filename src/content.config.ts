@@ -67,6 +67,8 @@ const projects = defineCollection({
           height: z.number().int().positive(),
           alt: z.string(),
           caption: z.string(),
+          // Show the player controls, for clips with sound worth hearing.
+          controls: z.boolean().default(false),
         }),
       )
       .default([]),

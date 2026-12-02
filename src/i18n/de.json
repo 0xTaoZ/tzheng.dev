@@ -187,6 +187,10 @@
     "en": "Desktop app for coding agents",
     "de": "Desktop-App für Coding-Agents"
   },
+  "90c40ddc8fdd": {
+    "en": "One memory for all your coding agents. A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory, and sends each agent only what is new to it.",
+    "de": "Ein Gedächtnis für alle Coding-Agents. Eine Mac-App, die Claude Code, Codex und Gemini CLI in einem Gruppenchat mit einem gemeinsamen, in Git versionierten Gedächtnis zusammenbringt und jedem Agent nur schickt, was für ihn neu ist."
+  },
   "56286f8d9366": {
     "en": "Read the case study",
     "de": "Zur Fallstudie"
@@ -218,6 +222,14 @@
   "3ce5d1e03446": {
     "en": "<k0/> fewer input tokens at <k1/> turns in a fixed replay benchmark.",
     "de": "<k0/> weniger Input-Tokens nach <k1/> Runden in einem festen Replay-Benchmark."
+  },
+  "cf01481f626d": {
+    "en": "Privacy",
+    "de": "Datenschutz"
+  },
+  "cffd5b5ce15b": {
+    "en": "No analytics, no crash reporting, no API keys. Runs on your own subscriptions.",
+    "de": "Keine Analytics, keine Absturzberichte, keine API-Schlüssel. Läuft mit den eigenen Abonnements."
   },
   "33b71f45a05a": {
     "en": "Cloud investigation",
@@ -371,6 +383,18 @@
     "en": "All projects",
     "de": "Alle Projekte"
   },
+  "b6312bc88e7d": {
+    "en": "Security research",
+    "de": "Sicherheitsforschung"
+  },
+  "40e1fb4e586f": {
+    "en": "Security reports to five open-source projects through <k0/> private security advisories, HackerOne and vendor security teams.",
+    "de": "Sicherheitsmeldungen an fünf Open-Source-Projekte über private Sicherheitshinweise auf <k0/>, HackerOne und die Sicherheitsteams der Hersteller."
+  },
+  "eb71884f4ed9": {
+    "en": " All published reports ",
+    "de": " Alle veröffentlichten Meldungen "
+  },
   "baeffd059980": {
     "en": "Reported to <k0/>, which assigned the CVE and credited me with the discovery.",
     "de": "An <k0/> gemeldet, das die CVE vergeben und mir die Entdeckung zuerkannt hat."
@@ -378,6 +402,30 @@
   "944150b41155": {
     "en": "Upstream fix in progress. Technical details will follow the public advisory.",
     "de": "Upstream-Korrektur in Arbeit. Technische Details folgen mit dem öffentlichen Advisory."
+  },
+  "df91c64c9d6c": {
+    "en": "Pangolin · High, CVSS <k0/>",
+    "de": "Pangolin · Hoch, CVSS <k0/>"
+  },
+  "943a9c13321f": {
+    "en": " A domain-attached redirect answered on another organization's host and on the dashboard host. Fixed in Pangolin <k0/>. <x0>Read the advisory ↗</x0> ",
+    "de": " Eine an eine Domain gebundene Weiterleitung antwortete auf dem Host einer anderen Organisation und auf dem Dashboard-Host. Behoben in Pangolin <k0/>. <x0>Zum Advisory ↗</x0> "
+  },
+  "1be68133bbf1": {
+    "en": "HackerOne",
+    "de": "HackerOne"
+  },
+  "c6053ef1bfdd": {
+    "en": "AWS <k0/>",
+    "de": "AWS <k0/>"
+  },
+  "8971ca52b228": {
+    "en": " Reported through HackerOne and verified by the program. The fix shipped in <k0/> <k1/>. <x0><k2/> <k3/> ↗</x0> ",
+    "de": " Über HackerOne gemeldet und vom Programm bestätigt. Der Fix ist in <k0/> <k1/> enthalten. <x0><k2/> <k3/> ↗</x0> "
+  },
+  "0927072a84e0": {
+    "en": "Further reports are in coordinated disclosure. Products are named only after their advisories are public.",
+    "de": "Weitere Meldungen laufen in koordinierter Offenlegung. Produkte werden erst genannt, wenn ihre Advisories öffentlich sind."
   },
   "51dbd08f4359": {
     "en": " Fixes I needed in tools I use, sent upstream and merged after review. ",
@@ -1339,60 +1387,12 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "3e20cab7efde": {
-    "en": "OneBrain Rooms walkthrough: create a group, ask the agents at once, Claude builds, Codex reviews, Gemini records the decision in the team memory.",
-    "de": "OneBrain-Rooms-Rundgang: Gruppe anlegen, alle Agents gleichzeitig fragen, Claude baut, Codex prüft, Gemini hält die Entscheidung im Teamgedächtnis fest."
+  "8f884d6af2e0": {
+    "en": "OneBrain Rooms in <k0/> seconds: Claude builds a login feature, Codex reviews it, Gemini records the decision, and DeepSeek joins late and answers from the shared memory instead of rereading the thread.",
+    "de": "OneBrain Rooms in <k0/> Sekunden: Claude baut eine Login-Funktion, Codex prüft sie, Gemini hält die Entscheidung fest, und DeepSeek kommt später dazu und antwortet aus dem gemeinsamen Gedächtnis, statt den ganzen Verlauf neu zu lesen."
   },
-  "95c66c9690d5": {
-    "en": "From first launch to a reviewed change: the app finds the agents on the Mac, one group chat, one shared memory.",
-    "de": "Vom ersten Start bis zur geprüften Änderung: Die App findet die Agents auf dem Mac, ein Gruppenchat, ein gemeinsames Gedächtnis."
-  },
-  "90c40ddc8fdd": {
-    "en": "One memory for all your coding agents. A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory, and sends each agent only what is new to it.",
-    "de": "Ein Gedächtnis für alle Coding-Agents. Eine Mac-App, die Claude Code, Codex und Gemini CLI in einem Gruppenchat mit einem gemeinsamen, in Git versionierten Gedächtnis zusammenbringt und jedem Agent nur schickt, was für ihn neu ist."
-  },
-  "cf01481f626d": {
-    "en": "Privacy",
-    "de": "Datenschutz"
-  },
-  "cffd5b5ce15b": {
-    "en": "No analytics, no crash reporting, no API keys. Runs on your own subscriptions.",
-    "de": "Keine Analytics, keine Absturzberichte, keine API-Schlüssel. Läuft mit den eigenen Abonnements."
-  },
-  "b6312bc88e7d": {
-    "en": "Security research",
-    "de": "Sicherheitsforschung"
-  },
-  "40e1fb4e586f": {
-    "en": "Security reports to five open-source projects through <k0/> private security advisories, HackerOne and vendor security teams.",
-    "de": "Sicherheitsmeldungen an fünf Open-Source-Projekte über private Sicherheitshinweise auf <k0/>, HackerOne und die Sicherheitsteams der Hersteller."
-  },
-  "eb71884f4ed9": {
-    "en": " All published reports ",
-    "de": " Alle veröffentlichten Meldungen "
-  },
-  "df91c64c9d6c": {
-    "en": "Pangolin · High, CVSS <k0/>",
-    "de": "Pangolin · Hoch, CVSS <k0/>"
-  },
-  "943a9c13321f": {
-    "en": " A domain-attached redirect answered on another organization's host and on the dashboard host. Fixed in Pangolin <k0/>. <x0>Read the advisory ↗</x0> ",
-    "de": " Eine an eine Domain gebundene Weiterleitung antwortete auf dem Host einer anderen Organisation und auf dem Dashboard-Host. Behoben in Pangolin <k0/>. <x0>Zum Advisory ↗</x0> "
-  },
-  "1be68133bbf1": {
-    "en": "HackerOne",
-    "de": "HackerOne"
-  },
-  "c6053ef1bfdd": {
-    "en": "AWS <k0/>",
-    "de": "AWS <k0/>"
-  },
-  "8971ca52b228": {
-    "en": " Reported through HackerOne and verified by the program. The fix shipped in <k0/> <k1/>. <x0><k2/> <k3/> ↗</x0> ",
-    "de": " Über HackerOne gemeldet und vom Programm bestätigt. Der Fix ist in <k0/> <k1/> enthalten. <x0><k2/> <k3/> ↗</x0> "
-  },
-  "0927072a84e0": {
-    "en": "Further reports are in coordinated disclosure. Products are named only after their advisories are public.",
-    "de": "Weitere Meldungen laufen in koordinierter Offenlegung. Produkte werden erst genannt, wenn ihre Advisories öffentlich sind."
+  "d687c6bd8a0d": {
+    "en": "<k0/> seconds: Claude builds, Codex reviews, Gemini records the decision, and an agent that joins late answers from the shared memory. Turn on sound in the player.",
+    "de": "<k0/> Sekunden: Claude baut, Codex prüft, Gemini hält die Entscheidung fest, und ein später hinzugekommener Agent antwortet aus dem gemeinsamen Gedächtnis. Ton im Player einschalten."
   }
 }

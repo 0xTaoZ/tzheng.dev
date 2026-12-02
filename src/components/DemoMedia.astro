@@ -10,6 +10,7 @@ interface Item {
   height: number;
   alt: string;
   caption: string;
+  controls?: boolean;
 }
 interface Props {
   items: Item[];
@@ -31,6 +32,7 @@ const { items, eager = false, class: className } = Astro.props;
             loop
             playsinline
             preload="none"
+            controls={item.controls}
             poster={item.poster}
             width={item.width}
             height={item.height}

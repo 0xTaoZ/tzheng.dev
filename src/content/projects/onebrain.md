@@ -28,12 +28,13 @@ release:
   license: "Apache-2.0"
 media:
   - kind: "video"
-    src: "/media/onebrain/walkthrough.mp4"
-    poster: "/media/onebrain/walkthrough.webp"
-    width: 1440
+    src: "/media/onebrain/promo.mp4"
+    poster: "/media/onebrain/promo.webp"
+    width: 1600
     height: 900
-    alt: "OneBrain Rooms walkthrough: create a group, ask the agents at once, Claude builds, Codex reviews, Gemini records the decision in the team memory."
-    caption: "From first launch to a reviewed change: the app finds the agents on the Mac, one group chat, one shared memory."
+    alt: "OneBrain Rooms in 38 seconds: Claude builds a login feature, Codex reviews it, Gemini records the decision, and DeepSeek joins late and answers from the shared memory instead of rereading the thread."
+    caption: "38 seconds: Claude builds, Codex reviews, Gemini records the decision, and an agent that joins late answers from the shared memory. Turn on sound in the player."
+    controls: true
   - kind: "video"
     src: "/media/onebrain/work.mp4"
     poster: "/media/onebrain/work.webp"
