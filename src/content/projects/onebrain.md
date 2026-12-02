@@ -1,7 +1,7 @@
 ---
 title: "OneBrain Rooms"
 slug: "onebrain"
-date: "2026-11-25"
+date: "2026-11-29"
 status: "open-source"
 type: "Desktop app for coding agents"
 featured: true
@@ -14,42 +14,58 @@ homepageFacts:
     text: "One Markdown team memory in git, each change signed by its agent."
   - label: "Tokens"
     text: "80.9% fewer input tokens at 100 turns in a fixed replay benchmark."
-  - label: "Safety"
-    text: "Every agent run can be undone; risky commands need approval."
+  - label: "Privacy"
+    text: "No analytics, no crash reporting, no API keys. Runs on your own subscriptions."
 stack: ["Rust", "Tauri", "React", "TypeScript", "SQLite"]
 github: "https://github.com/0xTaoZ/onebrain-rooms"
-excerpt: "A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory. Each agent reads only what is new to it."
-outcome: "Released as v0.1.7 for Apple Silicon on November 27, 2026, under the Apache 2.0 license."
+excerpt: "One memory for all your coding agents. A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory, and sends each agent only what is new to it."
+outcome: "v0.1.8 released November 29, 2026 for Apple Silicon under Apache 2.0. 41 GitHub stars in its first week."
+release:
+  version: "v0.1.8"
+  date: "2026-11-29"
+  url: "https://github.com/0xTaoZ/onebrain-rooms/releases/latest"
+  os: "macOS (Apple Silicon)"
+  license: "Apache-2.0"
+media:
+  - kind: "video"
+    src: "/media/onebrain/walkthrough.mp4"
+    poster: "/media/onebrain/walkthrough.webp"
+    width: 1440
+    height: 900
+    alt: "OneBrain Rooms walkthrough: create a group, ask the agents at once, Claude builds, Codex reviews, Gemini records the decision in the team memory."
+    caption: "From first launch to a reviewed change: the app finds the agents on the Mac, one group chat, one shared memory."
+  - kind: "video"
+    src: "/media/onebrain/work.mp4"
+    poster: "/media/onebrain/work.webp"
+    width: 1280
+    height: 900
+    alt: "Work mode: the lead agent drafts a plan, the user approves it, steps run and another vendor reviews them."
+    caption: "Work mode. The lead plans who does what, Codex reviews, you give the final OK."
+  - kind: "video"
+    src: "/media/onebrain/brain.mp4"
+    poster: "/media/onebrain/brain.webp"
+    width: 1280
+    height: 900
+    alt: "Team memory page with decisions, the agent that wrote each one, older versions and full-text search."
+    caption: "The team memory. Every change shows which agent made it; old versions restore in one click."
+  - kind: "video"
+    src: "/media/onebrain/members.mp4"
+    poster: "/media/onebrain/members.webp"
+    width: 1280
+    height: 900
+    alt: "Members panel with each agent's model, the remaining Codex quota and a six-month activity heatmap."
+    caption: "Who is busy, on which model, with how much Codex quota left."
 ---
 
-## The problem
+## Why it exists
 
-I use several coding agents on the same task. Two costs kept coming back. Each agent reread the whole conversation every turn, and a second opinion meant copying the request, the diff and the last answer from one terminal to another.
+Coding agents from different vendors do not talk to each other. Using Claude Code to write a change and Codex to review it meant copying the request, the diff and the last answer between terminals. Each agent also reread the whole conversation on every turn, and each vendor kept its own memory, so what Claude learned about a project was news to Codex the next day.
 
-Each vendor also keeps its own memory. What Claude learns about a project, Codex never sees, so decisions had to be explained again for every agent.
+OneBrain Rooms puts them in one chat with one memory. `@` one agent, `@all` for everyone, or no mention and the best fit answers.
 
-## How it works
+## The numbers
 
-OneBrain Rooms runs the coding CLIs that are already installed and signed in on the Mac, on the user's own subscriptions. It never handles API keys.
-
-```text
-Claude Code   Codex   Gemini CLI
-      \         |         /
-       OneBrain Rooms (one group chat)
-         read cursor per agent
-         git checkpoint per run
-                 |
-      ~/OneBrain/brain  (Markdown in git)
-```
-
-- **Read cursor per agent.** The runner records the last message each agent session saw and sends only the newer ones. A member who joins late starts from a handoff assembled from stored data.
-- **Team memory.** `~/OneBrain/brain` is a folder of Markdown files that follows the `AGENTS.md` convention. Agents read the index, open only the files a task needs, and write down decisions and handoffs. After each run the changes are committed with the agent as author.
-- **Undo.** The app can roll back the files a run touched. If those files changed afterwards, it checks for conflicts before writing anything.
-- **Approvals.** Commands that write outside the project or rewrite history are flagged and can never be allowed permanently. Scheduled tasks post through the same path and the same rules.
-
-## Measured result
-
-The token benchmark replays a fixed three-agent conversation with one mention per turn and counts input tokens from the app's prompt builder with cl100k.
+The runner keeps a read cursor for every agent session and sends only the messages that agent has not seen. A fixed three-agent replay, counted with cl100k from the app's own prompt builder:
 
 | Turns | Reread full history | OneBrain | Saved |
 | ---: | ---: | ---: | ---: |
@@ -58,14 +74,34 @@ The token benchmark replays a fixed three-agent conversation with one mention pe
 | 60 | 268,112 | 73,399 | 72.6% |
 | 100 | 649,322 | 123,829 | 80.9% |
 
-Against a baseline that sends only the prompt without history, the saving at 100 turns is 22.8%. These are benchmark counts, not provider bills. The method and the replay script are in the repository.
+![Cumulative input tokens over 100 turns: 649,322 when rereading history, 123,829 with OneBrain.](/media/onebrain/token-chart.svg)
+
+A reviewer who joins at turn 100 starts with 1,775 input tokens instead of 11,528. Against a baseline that sends only the prompt without history, the saving at 100 turns is 22.8%. Both numbers are published because the first alone would overstate the result. These are benchmark counts, not provider bills, and the replay is in the repository so anyone can rerun it.
+
+## How it works
+
+```text
+Claude Code   Codex   Gemini CLI      your own CLIs and subscriptions
+      \         |         /
+       OneBrain Rooms (one group chat on the Mac)
+         read cursor per agent
+         git checkpoint per run
+                 |
+      ~/OneBrain/brain  (Markdown in git)
+```
+
+- **Team memory.** `~/OneBrain/brain` is a folder of Markdown that follows the `AGENTS.md` convention. Agents read the index, open only the files a task needs, and write down decisions, rules and handoffs as they work. After each run the app commits the changes with the agent as author, so every line traces back to an agent and a run.
+- **Undo for every run.** Each run gets a git checkpoint. Undo rolls back the files it touched and checks for conflicts first if they changed afterwards.
+- **Approvals that cannot be bypassed.** Commands that write outside the project or rewrite history are flagged on the approval card and can never be allowed permanently. Scheduled tasks go through the same path.
+- **Per-member models.** Each member's model and thinking effort come from what the installed agents actually offer.
+- **Nothing leaves the Mac.** The product-analytics and crash-reporting clients and the upstream cloud services were removed. GitHub access uses the local `gh` sign-in or a token that stays encrypted on the Mac.
 
 ## Stack
 
-Rust with Axum, SQLx and SQLite for the backend, React and TypeScript for the interface, and Tauri for the desktop shell. The project is built on OpenTeams (Apache-2.0).
+Rust with Axum, SQLx and SQLite for the backend, React and TypeScript for the interface, Tauri for the desktop shell. OneBrain Rooms extends the open-source OpenTeams codebase (Apache-2.0). The per-agent read cursors, the team memory, the run checkpoints, the scheduler and the token benchmark were added on top of OpenTeams 1.0.28.
 
-## Limits
+## Try it
 
-- Apple Silicon Macs only.
-- Releases are ad-hoc signed without Apple notarization, so macOS may ask for confirmation on first launch.
-- It needs at least one coding CLI that is installed and signed in.
+Download the DMG from the [latest release](https://github.com/0xTaoZ/onebrain-rooms/releases/latest), verify it with `SHA256SUMS.txt` and drag OneBrain to Applications. It needs an Apple Silicon Mac and at least one of Claude Code, Codex or Gemini CLI, signed in. The build is ad-hoc signed without Apple notarization; the DMG's "Read Me First" guide shows how to open it the first time.
+
+The design story and the benchmark method are in the article [Running Claude Code, Codex and Gemini in one chat with a shared memory](/articles/onebrain-shared-memory-for-coding-agents/). Issues and first impressions are welcome on [GitHub](https://github.com/0xTaoZ/onebrain-rooms/issues).

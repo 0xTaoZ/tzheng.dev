@@ -2,6 +2,7 @@
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { entrySlug, byPublication, readingTime } from "../../lib/content";
+import DemoMedia from "../../components/DemoMedia.astro";
 
 export async function getStaticPaths() {
   const projects = await getCollection("projects");
@@ -24,8 +25,22 @@ const projectUrl = new URL(
   Astro.site,
 ).toString();
 const projectKeywords = [project.data.type, ...project.data.stack];
+const release = project.data.release;
+const leadImage = project.data.media.find((item) => item.poster || item.kind === "image");
 const projectSchema = {
-  "@type": "SoftwareSourceCode",
+  "@type": release ? ["SoftwareSourceCode", "SoftwareApplication"] : "SoftwareSourceCode",
+  ...(release && {
+    softwareVersion: release.version,
+    datePublished: release.date.toISOString(),
+    downloadUrl: release.url,
+    operatingSystem: release.os,
+    license: release.license,
+    offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+    sameAs: [project.data.github, release.url].filter(Boolean),
+  }),
+  ...(leadImage && {
+    image: new URL(leadImage.poster ?? leadImage.src, Astro.site).toString(),
+  }),
   "@id": `${projectUrl}#project`,
   name: project.data.title,
   description: project.data.excerpt,
@@ -36,7 +51,7 @@ const projectSchema = {
   keywords: projectKeywords,
   codeRepository: project.data.github,
   programmingLanguage: project.data.stack,
-  applicationCategory: project.data.type,
+  applicationCategory: release ? "DeveloperApplication" : project.data.type,
 };
 
 const breadcrumbSchema = {
@@ -107,9 +122,16 @@ const breadcrumbSchema = {
             {project.data.github.includes("/pull/") ? "Read the merged PR ↗" : "Source on GitHub ↗"}
           </a>
         )}
+        {release && (
+          <a class="button" href={release.url}>
+            Download {release.version} for {release.os} ↗
+          </a>
+        )}
         {project.data.demo && <a class="button" href={project.data.demo}>Demo ↗</a>}
       </div>
     </header>
+    <DemoMedia items={project.data.media} eager />
+
     {headings.filter((heading) => heading.depth <= 3).length > 1 && (
       <nav class="toc" aria-label="Table of contents">
         <strong>Contents</strong>

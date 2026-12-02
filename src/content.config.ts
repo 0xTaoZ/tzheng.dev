@@ -46,6 +46,30 @@ const projects = defineCollection({
     demo: z.url().optional(),
     excerpt: z.string(),
     outcome: z.string().optional(),
+    // Downloadable software: adds SoftwareApplication data and a download link.
+    release: z
+      .object({
+        version: z.string(),
+        date: z.coerce.date(),
+        url: z.url(),
+        os: z.string(),
+        license: z.string(),
+      })
+      .optional(),
+    // Self-hosted demo media under public/media. Videos load only when shown.
+    media: z
+      .array(
+        z.object({
+          kind: z.enum(["video", "image"]),
+          src: z.string().startsWith("/media/"),
+          poster: z.string().startsWith("/media/").optional(),
+          width: z.number().int().positive(),
+          height: z.number().int().positive(),
+          alt: z.string(),
+          caption: z.string(),
+        }),
+      )
+      .default([]),
   }),
 });
 

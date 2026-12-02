@@ -1,0 +1,113 @@
+---
+// Demo videos and screenshots for a project. Videos carry a poster, load
+// nothing until they scroll into view, play muted while visible and pause
+// when they leave. With reduced motion they stay paused and show controls.
+interface Item {
+  kind: "video" | "image";
+  src: string;
+  poster?: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+}
+interface Props {
+  items: Item[];
+  eager?: boolean;
+  class?: string;
+}
+const { items, eager = false, class: className } = Astro.props;
+---
+
+{items.length > 0 && (
+  <div class:list={["demo-media", className]}>
+    {items.map((item, index) => (
+      <figure class:list={["demo-item", index === 0 && "demo-lead"]}>
+        {item.kind === "video" ? (
+          <video
+            class="demo-video"
+            data-demo-video
+            muted
+            loop
+            playsinline
+            preload="none"
+            poster={item.poster}
+            width={item.width}
+            height={item.height}
+            aria-label={item.alt}
+          >
+            <source src={item.src} type="video/mp4" />
+          </video>
+        ) : (
+          <img
+            src={item.src}
+            alt={item.alt}
+            width={item.width}
+            height={item.height}
+            loading={eager && index === 0 ? "eager" : "lazy"}
+            decoding="async"
+          />
+        )}
+        <figcaption>{item.caption}</figcaption>
+      </figure>
+    ))}
+  </div>
+)}
+
+<script>
+  const videos = document.querySelectorAll<HTMLVideoElement>("[data-demo-video]");
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) {
+    videos.forEach((video) => {
+      video.controls = true;
+      video.preload = "metadata";
+    });
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          const video = entry.target as HTMLVideoElement;
+          if (entry.isIntersecting) {
+            if (video.preload === "none") video.preload = "auto";
+            video.play().catch(() => {
+              video.controls = true;
+            });
+          } else {
+            video.pause();
+          }
+        }
+      },
+      { threshold: 0.35 },
+    );
+    videos.forEach((video) => observer.observe(video));
+  }
+</script>
+
+<style>
+  .demo-media {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1.25rem;
+    margin: 2rem 0;
+  }
+  .demo-item {
+    margin: 0;
+  }
+  .demo-lead {
+    grid-column: 1 / -1;
+  }
+  .demo-item video,
+  .demo-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    background: var(--surface-2);
+  }
+  figcaption {
+    margin-top: 0.6rem;
+    color: var(--text-3);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+</style>
