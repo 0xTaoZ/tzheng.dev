@@ -19,13 +19,13 @@
     "en": "Sections",
     "de": "Abschnitte"
   },
-  "6cc3364a242c": {
-    "en": "Open source",
-    "de": "Open Source"
-  },
   "53e890d5f0ff": {
     "en": "Projects",
     "de": "Projekte"
+  },
+  "6cc3364a242c": {
+    "en": "Open source",
+    "de": "Open Source"
   },
   "2dabb8334b6c": {
     "en": "Writing",
@@ -175,153 +175,17 @@
     "en": "<k0/> notes, archived by month",
     "de": "<k0/> Beiträge, nach Monaten archiviert"
   },
-  "51dbd08f4359": {
-    "en": " Fixes I needed in tools I use, sent upstream and merged after review. ",
-    "de": " Korrekturen für Werkzeuge, die ich selbst nutze, upstream eingereicht und nach Review gemergt. "
+  "e22c63b74601": {
+    "en": " OneBrain Rooms, a Mac app where coding agents share one memory. Below it, command-line tools for log and host review and a <k0/> lab from a course project. ",
+    "de": " OneBrain Rooms, eine Mac-App, in der Coding-Agents ein gemeinsames Gedächtnis teilen. Darunter Kommandozeilen-Tools für die Auswertung von Logs und Hosts sowie ein <k0/>-Labor aus einem Kursprojekt. "
   },
-  "16280a018312": {
-    "en": " All merged PRs ",
-    "de": " Alle gemergten PRs "
+  "88478734fb3d": {
+    "en": "OneBrain Rooms",
+    "de": "OneBrain Rooms"
   },
-  "baeffd059980": {
-    "en": "Reported to <k0/>, which assigned the CVE and credited me with the discovery.",
-    "de": "An <k0/> gemeldet, das die CVE vergeben und mir die Entdeckung zuerkannt hat."
-  },
-  "944150b41155": {
-    "en": "Upstream fix in progress. Technical details will follow the public advisory.",
-    "de": "Upstream-Korrektur in Arbeit. Technische Details folgen mit dem öffentlichen Advisory."
-  },
-  "99e076d90687": {
-    "en": "Merged into",
-    "de": "Gemergt in"
-  },
-  "3c880c7d8e04": {
-    "en": "PRs",
-    "de": "PRs"
-  },
-  "adb03812b4ef": {
-    "en": "Stars",
-    "de": "Sterne"
-  },
-  "f039f1fac82f": {
-    "en": "Merged per month",
-    "de": "Merges pro Monat"
-  },
-  "cee380999353": {
-    "en": "<k0/><x0>to date</x0>",
-    "de": "<k0/><x0>bisher</x0>"
-  },
-  "e9eb77f1642f": {
-    "en": " Snapshot verified <k0/>: merged pull requests by <k1/> outside personal repositories; stars as of the same date. ",
-    "de": " Stand <k0/>: gemergte Pull Requests von <k1/> außerhalb eigener Repositories; Sterne zum selben Datum. "
-  },
-  "04c89a413139": {
-    "en": "A year on <k0/>",
-    "de": "Ein Jahr auf <k0/>"
-  },
-  "32acf81d6237": {
-    "en": "<x0><k0/></x0> public contributions",
-    "de": "<x0><k0/></x0> öffentliche Beiträge"
-  },
-  "95329167baad": {
-    "en": "<x0><k0/></x0> active days",
-    "de": "<x0><k0/></x0> aktive Tage"
-  },
-  "19e39b22d87e": {
-    "en": "busiest <x0><k0/></x0> (<k1/>)",
-    "de": "aktivster Tag <x0><k0/></x0> (<k1/>)"
-  },
-  "f5ec14285b05": {
-    "en": "Public contribution calendar from <k0/> <x0>Drag to turn it.<x1> Hover a bar for the day.</x1></x0>",
-    "de": "Öffentlicher Beitragskalender von <k0/> <x0>Zum Drehen ziehen.<x1> Für den Tag über einen Balken fahren.</x1></x0>"
-  },
-  "d9ff2d0ce3d4": {
-    "en": "Amazon Web Services (AWS), <k0/> merged",
-    "de": "Amazon Web Services (AWS), <k0/> gemergt"
-  },
-  "ee257a870678": {
-    "en": "Validate <k0/> lifecycle policies.",
-    "de": "<k0/>-Lebenszyklusrichtlinien validieren."
-  },
-  "1baa06b4c8bc": {
-    "en": "Problem",
-    "de": "Problem"
-  },
-  "09af9705fdb6": {
-    "en": "A bare <k0/> used as a CreationPolicy or UpdatePolicy passed linting, but <k1/> rejected it unless AWS::LanguageExtensions resolved it first.",
-    "de": "Ein reines <k0/> als CreationPolicy oder UpdatePolicy bestand das Linting, <k1/> lehnte es aber ab, sofern AWS::LanguageExtensions es nicht vorher auflöste."
-  },
-  "64fbd995d3b6": {
-    "en": "Change",
-    "de": "Änderung"
-  },
-  "fc544ff6c791": {
-    "en": "Check CreationPolicy and UpdatePolicy at the policy layer. Keep the shared <k0/> resolver unchanged.",
-    "de": "CreationPolicy und UpdatePolicy auf der Policy-Ebene prüfen. Den gemeinsamen <k0/>-Resolver unverändert lassen."
-  },
-  "21e2caea4476": {
-    "en": "Why",
-    "de": "Warum"
-  },
-  "c282012f64fa": {
-    "en": "The rule belongs to the policy attribute; other uses of the function need to keep working.",
-    "de": "Die Regel gehört zum Policy-Attribut; andere Verwendungen der Funktion müssen weiter funktionieren."
-  },
-  "52c5cb400f79": {
-    "en": "Merged <k0/> · policy and intrinsic-function tests",
-    "de": "Gemergt <k0/> · Tests für Policies und intrinsische Funktionen"
-  },
-  "eb370c1bc9d0": {
-    "en": "Merged patch <k0/>",
-    "de": "Gemergter Patch <k0/>"
-  },
-  "23a11e555276": {
-    "en": "Infrastructure / SSH, <k0/> merged",
-    "de": "Infrastruktur / SSH, <k0/> gemergt"
-  },
-  "b86e5d460fe2": {
-    "en": "Support <k0/> host certificates.",
-    "de": "<k0/>-Host-Zertifikate unterstützen."
-  },
-  "bffa258c4e6c": {
-    "en": "<k0/> certificate-authority entries were skipped while loading known_hosts. A server signed by a trusted CA then appeared to be an unknown host under strict checking.",
-    "de": "<k0/>-CA-Einträge wurden beim Laden von known_hosts übersprungen. Ein von einer vertrauenswürdigen CA signierter Server erschien bei strenger Prüfung dann als unbekannter Host."
-  },
-  "c54f8a1e8f70": {
-    "en": "Keep CA entries separately, then check the host pattern, certificate principal and validity period. Strict checking stays enabled.",
-    "de": "CA-Einträge getrennt speichern, dann Host-Muster, Zertifikats-Principal und Gültigkeitsdauer prüfen. Die strenge Prüfung bleibt aktiv."
-  },
-  "1c630eaade73": {
-    "en": "Supporting the certificate format still requires checking whether that certificate is trusted.",
-    "de": "Das Zertifikatsformat zu unterstützen heißt weiterhin zu prüfen, ob dem Zertifikat vertraut wird."
-  },
-  "64292f2aa1d0": {
-    "en": "Merged <k0/> · connector regression tests",
-    "de": "Gemergt <k0/> · Regressionstests für den Connector"
-  },
-  "263db9265c06": {
-    "en": "<k0/> / Security checks, <k1/> merged",
-    "de": "<k0/> / Sicherheitsprüfungen, <k1/> gemergt"
-  },
-  "e73726e52bf3": {
-    "en": "Report Pods using <k0/> volumes.",
-    "de": "Pods mit <k0/>-Volumes melden."
-  },
-  "591cf2a999aa": {
-    "en": "Pods can mount node filesystem paths with <k0/> volumes. A useful check needs volume evidence from the <k1/> service model.",
-    "de": "Pods können mit <k0/>-Volumes Dateisystempfade des Knotens einbinden. Eine brauchbare Prüfung braucht Volume-Daten aus dem <k1/>-Service-Modell."
-  },
-  "426cca9ff8bd": {
-    "en": "Collect Pod volume data and report one finding per Pod. Tests cover the collected data and the check.",
-    "de": "Volume-Daten der Pods erfassen und pro Pod ein Ergebnis melden. Tests decken die erfassten Daten und die Prüfung ab."
-  },
-  "a736591a9807": {
-    "en": "The check can only evaluate volumes that the collector has kept in the Pod model.",
-    "de": "Die Prüfung kann nur Volumes bewerten, die der Collector im Pod-Modell behalten hat."
-  },
-  "0aed37091e38": {
-    "en": "Merged <k0/> · service collection and check tests",
-    "de": "Gemergt <k0/> · Tests für Service-Erfassung und Prüfung"
+  "cd60b76ada12": {
+    "en": "Desktop app for coding agents",
+    "de": "Desktop-App für Coding-Agents"
   },
   "56286f8d9366": {
     "en": "Read the case study",
@@ -330,6 +194,30 @@
   "6da13addb000": {
     "en": "Source",
     "de": "Quellcode"
+  },
+  "dd3b86d1ef21": {
+    "en": "Product",
+    "de": "Produkt"
+  },
+  "51219a6d960c": {
+    "en": "Claude Code, Codex and Gemini CLI in one Mac group chat.",
+    "de": "Claude Code, Codex und Gemini CLI in einem Gruppenchat auf dem Mac."
+  },
+  "89c8a2851d17": {
+    "en": "Memory",
+    "de": "Gedächtnis"
+  },
+  "ac9e7149e44f": {
+    "en": "One <k0/> team memory in git, each change signed by its agent.",
+    "de": "Ein gemeinsames <k0/>-Teamgedächtnis in Git; jede Änderung ist vom jeweiligen Agent signiert."
+  },
+  "c38c6c1f3a27": {
+    "en": "Tokens",
+    "de": "Tokens"
+  },
+  "3ce5d1e03446": {
+    "en": "<k0/> fewer input tokens at <k1/> turns in a fixed replay benchmark.",
+    "de": "<k0/> weniger Input-Tokens nach <k1/> Runden in einem festen Replay-Benchmark."
   },
   "33b71f45a05a": {
     "en": "Cloud investigation",
@@ -483,6 +371,154 @@
     "en": "All projects",
     "de": "Alle Projekte"
   },
+  "baeffd059980": {
+    "en": "Reported to <k0/>, which assigned the CVE and credited me with the discovery.",
+    "de": "An <k0/> gemeldet, das die CVE vergeben und mir die Entdeckung zuerkannt hat."
+  },
+  "944150b41155": {
+    "en": "Upstream fix in progress. Technical details will follow the public advisory.",
+    "de": "Upstream-Korrektur in Arbeit. Technische Details folgen mit dem öffentlichen Advisory."
+  },
+  "51dbd08f4359": {
+    "en": " Fixes I needed in tools I use, sent upstream and merged after review. ",
+    "de": " Korrekturen für Werkzeuge, die ich selbst nutze, upstream eingereicht und nach Review gemergt. "
+  },
+  "16280a018312": {
+    "en": " All merged PRs ",
+    "de": " Alle gemergten PRs "
+  },
+  "99e076d90687": {
+    "en": "Merged into",
+    "de": "Gemergt in"
+  },
+  "3c880c7d8e04": {
+    "en": "PRs",
+    "de": "PRs"
+  },
+  "adb03812b4ef": {
+    "en": "Stars",
+    "de": "Sterne"
+  },
+  "f039f1fac82f": {
+    "en": "Merged per month",
+    "de": "Merges pro Monat"
+  },
+  "cee380999353": {
+    "en": "<k0/><x0>to date</x0>",
+    "de": "<k0/><x0>bisher</x0>"
+  },
+  "e9eb77f1642f": {
+    "en": " Snapshot verified <k0/>: merged pull requests by <k1/> outside personal repositories; stars as of the same date. ",
+    "de": " Stand <k0/>: gemergte Pull Requests von <k1/> außerhalb eigener Repositories; Sterne zum selben Datum. "
+  },
+  "04c89a413139": {
+    "en": "A year on <k0/>",
+    "de": "Ein Jahr auf <k0/>"
+  },
+  "32acf81d6237": {
+    "en": "<x0><k0/></x0> public contributions",
+    "de": "<x0><k0/></x0> öffentliche Beiträge"
+  },
+  "95329167baad": {
+    "en": "<x0><k0/></x0> active days",
+    "de": "<x0><k0/></x0> aktive Tage"
+  },
+  "19e39b22d87e": {
+    "en": "busiest <x0><k0/></x0> (<k1/>)",
+    "de": "aktivster Tag <x0><k0/></x0> (<k1/>)"
+  },
+  "f5ec14285b05": {
+    "en": "Public contribution calendar from <k0/> <x0>Drag to turn it.<x1> Hover a bar for the day.</x1></x0>",
+    "de": "Öffentlicher Beitragskalender von <k0/> <x0>Zum Drehen ziehen.<x1> Für den Tag über einen Balken fahren.</x1></x0>"
+  },
+  "d9ff2d0ce3d4": {
+    "en": "Amazon Web Services (AWS), <k0/> merged",
+    "de": "Amazon Web Services (AWS), <k0/> gemergt"
+  },
+  "ee257a870678": {
+    "en": "Validate <k0/> lifecycle policies.",
+    "de": "<k0/>-Lebenszyklusrichtlinien validieren."
+  },
+  "1baa06b4c8bc": {
+    "en": "Problem",
+    "de": "Problem"
+  },
+  "09af9705fdb6": {
+    "en": "A bare <k0/> used as a CreationPolicy or UpdatePolicy passed linting, but <k1/> rejected it unless AWS::LanguageExtensions resolved it first.",
+    "de": "Ein reines <k0/> als CreationPolicy oder UpdatePolicy bestand das Linting, <k1/> lehnte es aber ab, sofern AWS::LanguageExtensions es nicht vorher auflöste."
+  },
+  "64fbd995d3b6": {
+    "en": "Change",
+    "de": "Änderung"
+  },
+  "fc544ff6c791": {
+    "en": "Check CreationPolicy and UpdatePolicy at the policy layer. Keep the shared <k0/> resolver unchanged.",
+    "de": "CreationPolicy und UpdatePolicy auf der Policy-Ebene prüfen. Den gemeinsamen <k0/>-Resolver unverändert lassen."
+  },
+  "21e2caea4476": {
+    "en": "Why",
+    "de": "Warum"
+  },
+  "c282012f64fa": {
+    "en": "The rule belongs to the policy attribute; other uses of the function need to keep working.",
+    "de": "Die Regel gehört zum Policy-Attribut; andere Verwendungen der Funktion müssen weiter funktionieren."
+  },
+  "52c5cb400f79": {
+    "en": "Merged <k0/> · policy and intrinsic-function tests",
+    "de": "Gemergt <k0/> · Tests für Policies und intrinsische Funktionen"
+  },
+  "eb370c1bc9d0": {
+    "en": "Merged patch <k0/>",
+    "de": "Gemergter Patch <k0/>"
+  },
+  "23a11e555276": {
+    "en": "Infrastructure / SSH, <k0/> merged",
+    "de": "Infrastruktur / SSH, <k0/> gemergt"
+  },
+  "b86e5d460fe2": {
+    "en": "Support <k0/> host certificates.",
+    "de": "<k0/>-Host-Zertifikate unterstützen."
+  },
+  "bffa258c4e6c": {
+    "en": "<k0/> certificate-authority entries were skipped while loading known_hosts. A server signed by a trusted CA then appeared to be an unknown host under strict checking.",
+    "de": "<k0/>-CA-Einträge wurden beim Laden von known_hosts übersprungen. Ein von einer vertrauenswürdigen CA signierter Server erschien bei strenger Prüfung dann als unbekannter Host."
+  },
+  "c54f8a1e8f70": {
+    "en": "Keep CA entries separately, then check the host pattern, certificate principal and validity period. Strict checking stays enabled.",
+    "de": "CA-Einträge getrennt speichern, dann Host-Muster, Zertifikats-Principal und Gültigkeitsdauer prüfen. Die strenge Prüfung bleibt aktiv."
+  },
+  "1c630eaade73": {
+    "en": "Supporting the certificate format still requires checking whether that certificate is trusted.",
+    "de": "Das Zertifikatsformat zu unterstützen heißt weiterhin zu prüfen, ob dem Zertifikat vertraut wird."
+  },
+  "64292f2aa1d0": {
+    "en": "Merged <k0/> · connector regression tests",
+    "de": "Gemergt <k0/> · Regressionstests für den Connector"
+  },
+  "263db9265c06": {
+    "en": "<k0/> / Security checks, <k1/> merged",
+    "de": "<k0/> / Sicherheitsprüfungen, <k1/> gemergt"
+  },
+  "e73726e52bf3": {
+    "en": "Report Pods using <k0/> volumes.",
+    "de": "Pods mit <k0/>-Volumes melden."
+  },
+  "591cf2a999aa": {
+    "en": "Pods can mount node filesystem paths with <k0/> volumes. A useful check needs volume evidence from the <k1/> service model.",
+    "de": "Pods können mit <k0/>-Volumes Dateisystempfade des Knotens einbinden. Eine brauchbare Prüfung braucht Volume-Daten aus dem <k1/>-Service-Modell."
+  },
+  "426cca9ff8bd": {
+    "en": "Collect Pod volume data and report one finding per Pod. Tests cover the collected data and the check.",
+    "de": "Volume-Daten der Pods erfassen und pro Pod ein Ergebnis melden. Tests decken die erfassten Daten und die Prüfung ab."
+  },
+  "a736591a9807": {
+    "en": "The check can only evaluate volumes that the collector has kept in the Pod model.",
+    "de": "Die Prüfung kann nur Volumes bewerten, die der Collector im Pod-Modell behalten hat."
+  },
+  "0aed37091e38": {
+    "en": "Merged <k0/> · service collection and check tests",
+    "de": "Gemergt <k0/> · Tests für Service-Erfassung und Prüfung"
+  },
   "66ba35e56bb8": {
     "en": "Notes from my projects, open-source fixes and study.",
     "de": "Notizen zu meinen Projekten, Open-Source-Korrekturen und meinem Studium."
@@ -494,6 +530,18 @@
   "9a976fc228b6": {
     "en": "Selected",
     "de": "Ausgewählt"
+  },
+  "9b5f2c06a8fa": {
+    "en": "Engineering, <k0/> min",
+    "de": "Engineering, <k0/> Min."
+  },
+  "aa0bd13a9650": {
+    "en": "Running Claude Code, Codex and Gemini in one chat with a shared memory",
+    "de": "Claude Code, Codex und Gemini in einem Chat mit gemeinsamem Gedächtnis"
+  },
+  "f60218839cb0": {
+    "en": "Why I built OneBrain Rooms, a Mac app where coding agents from different vendors share one git-tracked memory and read only the messages they have not seen.",
+    "de": "Warum ich OneBrain Rooms gebaut habe: eine Mac-App, in der Coding-Agents verschiedener Anbieter ein gemeinsames, in Git versioniertes Gedächtnis teilen und nur die Nachrichten lesen, die sie noch nicht gesehen haben."
   },
   "17e9729fea49": {
     "en": "Cloud Security, <k0/> min",
@@ -698,6 +746,18 @@
   "ce3df4d81831": {
     "en": "See",
     "de": "Belege"
+  },
+  "9504046ef00d": {
+    "en": "Coding agents",
+    "de": "Coding-Agents"
+  },
+  "e014e6aef804": {
+    "en": "A desktop app that runs coding agents from several vendors in one chat with a shared memory, with measured token use.",
+    "de": "Eine Desktop-App, die Coding-Agents verschiedener Anbieter in einem Chat mit gemeinsamem Gedächtnis laufen lässt, mit gemessenem Token-Verbrauch."
+  },
+  "1ec541ca1048": {
+    "en": "Token benchmark",
+    "de": "Token-Benchmark"
   },
   "3714db2e57c6": {
     "en": "Systems &amp; infrastructure",
@@ -950,6 +1010,10 @@
   "690bc6bb6627": {
     "en": " © <k0/> <k1/>. Built <k2/> from <x0><k3/></x0>. ",
     "de": " © <k0/> <k1/>. Erstellt am <k2/> aus <x0><k3/></x0>. "
+  },
+  "dc876f4b6204": {
+    "en": "Search articles, projects and pages",
+    "de": "Artikel, Projekte und Seiten durchsuchen"
   },
   "7125cfaf438c": {
     "en": "Search articles, projects and pages…",
@@ -1275,84 +1339,60 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "b6ddd884a21e": {
-    "en": "Since <k0/> I have reported security issues to five open-source projects through <k1/> private security advisories, HackerOne and vendor security teams. Two reports have led to released fixes. Products are named here only after their advisory is public.",
-    "de": "Seit <k0/> habe ich Sicherheitslücken an fünf Open-Source-Projekte gemeldet, über private Sicherheitshinweise auf <k1/>, HackerOne und die Sicherheitsteams der Hersteller. Zwei Meldungen haben zu veröffentlichten Fixes geführt. Produkte nenne ich hier erst, wenn ihr Advisory öffentlich ist."
+  "3e20cab7efde": {
+    "en": "OneBrain Rooms walkthrough: create a group, ask the agents at once, Claude builds, Codex reviews, Gemini records the decision in the team memory.",
+    "de": "OneBrain-Rooms-Rundgang: Gruppe anlegen, alle Agents gleichzeitig fragen, Claude baut, Codex prüft, Gemini hält die Entscheidung im Teamgedächtnis fest."
   },
-  "e22c63b74601": {
-    "en": " OneBrain Rooms, a Mac app where coding agents share one memory. Below it, command-line tools for log and host review and a <k0/> lab from a course project. ",
-    "de": " OneBrain Rooms, eine Mac-App, in der Coding-Agents ein gemeinsames Gedächtnis teilen. Darunter Kommandozeilen-Tools für die Auswertung von Logs und Hosts sowie ein <k0/>-Labor aus einem Kursprojekt. "
+  "95c66c9690d5": {
+    "en": "From first launch to a reviewed change: the app finds the agents on the Mac, one group chat, one shared memory.",
+    "de": "Vom ersten Start bis zur geprüften Änderung: Die App findet die Agents auf dem Mac, ein Gruppenchat, ein gemeinsames Gedächtnis."
   },
-  "88478734fb3d": {
-    "en": "OneBrain Rooms",
-    "de": "OneBrain Rooms"
+  "90c40ddc8fdd": {
+    "en": "One memory for all your coding agents. A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory, and sends each agent only what is new to it.",
+    "de": "Ein Gedächtnis für alle Coding-Agents. Eine Mac-App, die Claude Code, Codex und Gemini CLI in einem Gruppenchat mit einem gemeinsamen, in Git versionierten Gedächtnis zusammenbringt und jedem Agent nur schickt, was für ihn neu ist."
   },
-  "cd60b76ada12": {
-    "en": "Desktop app for coding agents",
-    "de": "Desktop-App für Coding-Agents"
+  "cf01481f626d": {
+    "en": "Privacy",
+    "de": "Datenschutz"
   },
-  "b61ed0d83e5e": {
-    "en": "A Mac app that puts Claude Code, Codex and Gemini CLI in one group chat with a shared, git-tracked memory. Each agent reads only what is new to it.",
-    "de": "Eine Mac-App, die Claude Code, Codex und Gemini CLI in einem Gruppenchat mit einem gemeinsamen, in Git versionierten Gedächtnis zusammenbringt. Jeder Agent liest nur, was für ihn neu ist."
+  "cffd5b5ce15b": {
+    "en": "No analytics, no crash reporting, no API keys. Runs on your own subscriptions.",
+    "de": "Keine Analytics, keine Absturzberichte, keine API-Schlüssel. Läuft mit den eigenen Abonnements."
   },
-  "dd3b86d1ef21": {
-    "en": "Product",
-    "de": "Produkt"
+  "b6312bc88e7d": {
+    "en": "Security research",
+    "de": "Sicherheitsforschung"
   },
-  "51219a6d960c": {
-    "en": "Claude Code, Codex and Gemini CLI in one Mac group chat.",
-    "de": "Claude Code, Codex und Gemini CLI in einem Gruppenchat auf dem Mac."
+  "40e1fb4e586f": {
+    "en": "Security reports to five open-source projects through <k0/> private security advisories, HackerOne and vendor security teams.",
+    "de": "Sicherheitsmeldungen an fünf Open-Source-Projekte über private Sicherheitshinweise auf <k0/>, HackerOne und die Sicherheitsteams der Hersteller."
   },
-  "89c8a2851d17": {
-    "en": "Memory",
-    "de": "Gedächtnis"
+  "eb71884f4ed9": {
+    "en": " All published reports ",
+    "de": " Alle veröffentlichten Meldungen "
   },
-  "ac9e7149e44f": {
-    "en": "One <k0/> team memory in git, each change signed by its agent.",
-    "de": "Ein gemeinsames <k0/>-Teamgedächtnis in Git; jede Änderung ist vom jeweiligen Agent signiert."
+  "df91c64c9d6c": {
+    "en": "Pangolin · High, CVSS <k0/>",
+    "de": "Pangolin · Hoch, CVSS <k0/>"
   },
-  "c38c6c1f3a27": {
-    "en": "Tokens",
-    "de": "Tokens"
+  "943a9c13321f": {
+    "en": " A domain-attached redirect answered on another organization's host and on the dashboard host. Fixed in Pangolin <k0/>. <x0>Read the advisory ↗</x0> ",
+    "de": " Eine an eine Domain gebundene Weiterleitung antwortete auf dem Host einer anderen Organisation und auf dem Dashboard-Host. Behoben in Pangolin <k0/>. <x0>Zum Advisory ↗</x0> "
   },
-  "3ce5d1e03446": {
-    "en": "<k0/> fewer input tokens at <k1/> turns in a fixed replay benchmark.",
-    "de": "<k0/> weniger Input-Tokens nach <k1/> Runden in einem festen Replay-Benchmark."
+  "1be68133bbf1": {
+    "en": "HackerOne",
+    "de": "HackerOne"
   },
-  "db6e7e410412": {
-    "en": "Safety",
-    "de": "Sicherheit"
+  "c6053ef1bfdd": {
+    "en": "AWS <k0/>",
+    "de": "AWS <k0/>"
   },
-  "ddf656c20d75": {
-    "en": "Every agent run can be undone; risky commands need approval.",
-    "de": "Jeder Agent-Lauf lässt sich rückgängig machen; riskante Befehle brauchen eine Freigabe."
+  "8971ca52b228": {
+    "en": " Reported through HackerOne and verified by the program. The fix shipped in <k0/> <k1/>. <x0><k2/> <k3/> ↗</x0> ",
+    "de": " Über HackerOne gemeldet und vom Programm bestätigt. Der Fix ist in <k0/> <k1/> enthalten. <x0><k2/> <k3/> ↗</x0> "
   },
-  "9b5f2c06a8fa": {
-    "en": "Engineering, <k0/> min",
-    "de": "Engineering, <k0/> Min."
-  },
-  "aa0bd13a9650": {
-    "en": "Running Claude Code, Codex and Gemini in one chat with a shared memory",
-    "de": "Claude Code, Codex und Gemini in einem Chat mit gemeinsamem Gedächtnis"
-  },
-  "f60218839cb0": {
-    "en": "Why I built OneBrain Rooms, a Mac app where coding agents from different vendors share one git-tracked memory and read only the messages they have not seen.",
-    "de": "Warum ich OneBrain Rooms gebaut habe: eine Mac-App, in der Coding-Agents verschiedener Anbieter ein gemeinsames, in Git versioniertes Gedächtnis teilen und nur die Nachrichten lesen, die sie noch nicht gesehen haben."
-  },
-  "9504046ef00d": {
-    "en": "Coding agents",
-    "de": "Coding-Agents"
-  },
-  "e014e6aef804": {
-    "en": "A desktop app that runs coding agents from several vendors in one chat with a shared memory, with measured token use.",
-    "de": "Eine Desktop-App, die Coding-Agents verschiedener Anbieter in einem Chat mit gemeinsamem Gedächtnis laufen lässt, mit gemessenem Token-Verbrauch."
-  },
-  "1ec541ca1048": {
-    "en": "Token benchmark",
-    "de": "Token-Benchmark"
-  },
-  "dc876f4b6204": {
-    "en": "Search articles, projects and pages",
-    "de": "Artikel, Projekte und Seiten durchsuchen"
+  "0927072a84e0": {
+    "en": "Further reports are in coordinated disclosure. Products are named only after their advisories are public.",
+    "de": "Weitere Meldungen laufen in koordinierter Offenlegung. Produkte werden erst genannt, wenn ihre Advisories öffentlich sind."
   }
 }
