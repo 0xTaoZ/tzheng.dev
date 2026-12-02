@@ -8,8 +8,9 @@ interface Props {
 const { home = false } = Astro.props;
 const prefix = home ? "" : "/";
 const sections = [
-  { href: `${prefix}#contributions`, label: "Open source" },
   { href: `${prefix}#projects`, label: "Projects" },
+  { href: `${prefix}#security`, label: "Security research" },
+  { href: `${prefix}#contributions`, label: "Open source" },
   { href: `${prefix}#notes`, label: "Writing" },
   { href: `${prefix}#education`, label: "Education" },
   { href: `${prefix}#toolkit`, label: "Toolkit" },

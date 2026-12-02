@@ -15,6 +15,7 @@ import HomeNavigation from "../components/home/Navigation.astro";
 import HomeHero from "../components/home/Hero.astro";
 import HomeContributions from "../components/home/Contributions.astro";
 import HomeProjects from "../components/home/Projects.astro";
+import HomeSecurity from "../components/home/Security.astro";
 import HomeSystemGateway from "../components/home/SystemGateway.astro";
 import HomeArticles from "../components/home/Articles.astro";
 import HomeEducation from "../components/home/Education.astro";
@@ -83,8 +84,9 @@ const profileSchema = {
     <HomeNavigation />
     <main id="main-content" tabindex="-1">
       <HomeHero terminalLines={terminalLines} />
-      <HomeContributions />
       <HomeProjects />
+      <HomeSecurity />
+      <HomeContributions />
       <HomeArticles />
       <HomeEducation />
       <HomeToolkit />

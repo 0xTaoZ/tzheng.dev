@@ -2,8 +2,11 @@
 import { getCollection } from "astro:content";
 import SectionHeader from "./SectionHeader.astro";
 import { entrySlug, selectHomepageProjects } from "../../lib/content";
+import DemoMedia from "../DemoMedia.astro";
 const projects = selectHomepageProjects(await getCollection("projects"));
 const [featured, ...rest] = projects;
+// Only the lead clip appears on the homepage; the project page has the rest.
+const featuredDemo = featured.data.media.slice(0, 1);
 ---
 
 <section id="projects" class="section">
@@ -17,6 +20,8 @@ const [featured, ...rest] = projects;
         from a course project.
       </p>
     </SectionHeader>
+
+    <DemoMedia items={featuredDemo} class="home-demo" />
 
     <div class="project-rail">
       <div class="project-track">

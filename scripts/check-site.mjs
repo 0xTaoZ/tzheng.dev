@@ -113,9 +113,12 @@ assert(
   home.includes('id="contributions"'),
   "Homepage contribution section is missing.",
 );
+// Order decided by the site owner on 2026-12-02: the lead project, then
+// security research, then upstream contributions.
 assert(
-  home.indexOf('id="contributions"') < home.indexOf('id="projects"'),
-  "Upstream contributions must precede personal projects.",
+  home.indexOf('id="projects"') < home.indexOf('id="security"') &&
+    home.indexOf('id="security"') < home.indexOf('id="contributions"'),
+  "Homepage order must be projects, security research, then open source.",
 );
 assert.equal(
   (home.match(/data-upstream-case=/g) || []).length,

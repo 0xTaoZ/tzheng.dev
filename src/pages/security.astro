@@ -1,0 +1,114 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { advisories, research, scannerFixes } from "../data/disclosures";
+
+const pageUrl = "https://tzheng.dev/security/";
+const schema = [
+  {
+    "@type": "CollectionPage",
+    "@id": `${pageUrl}#page`,
+    name: "Security research by Haitao Zheng",
+    url: pageUrl,
+    about: { "@id": "https://tzheng.dev/#person" },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: advisories.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: `${item.id} · ${item.product}`,
+        ...(item.url && { url: item.url }),
+      })),
+    },
+  },
+  {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://tzheng.dev/" },
+      { "@type": "ListItem", position: 2, name: "Security research", item: pageUrl },
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title="Security research | Haitao Zheng"
+  description="Vulnerability reports by Haitao Zheng: a CVE assigned by Red Hat for Ansible, a credited Pangolin advisory, a HackerOne report fixed in AWS cfn-lint, and fixes to Prowler checks."
+  keywords={["vulnerability research", "coordinated disclosure", "CVE", "GitHub security advisory", "HackerOne"]}
+  structuredData={schema}
+>
+  <main id="main-content" tabindex="-1" class="shell contrib">
+    <header class="page-header contrib-intro">
+      <h1>Security research</h1>
+      <p>{research.summary}</p>
+      <p class="note">{research.policy}</p>
+    </header>
+
+    <section aria-labelledby="published">
+      <h2 id="published" class="security-heading">Published</h2>
+      {advisories.map((item) => (
+        <article class="disclosure-record">
+          <h3>{item.id}</h3>
+          <p><strong>{item.product}</strong> · {item.role}{item.severity && <> · {item.severity}</>}</p>
+          <p>{item.text}</p>
+          {item.url && <p><a class="text-link" href={item.url}>{item.urlLabel} ↗</a></p>}
+        </article>
+      ))}
+    </section>
+
+    <section aria-labelledby="scanner-fixes">
+      <h2 id="scanner-fixes" class="security-heading">Fixes to security checks</h2>
+      <p class="security-lede">
+        Merged fixes where a cloud security scanner reported a pass on a
+        configuration it was meant to flag.
+      </p>
+      <ul class="security-list">
+        {scannerFixes.map((fix) => (
+          <li><a href={fix.url}>{fix.label}</a>: {fix.title}.</li>
+        ))}
+      </ul>
+    </section>
+
+    <section aria-labelledby="method">
+      <h2 id="method" class="security-heading">How I report</h2>
+      <ul class="security-list">
+        <li>Private channel first: GitHub private security advisories, HackerOne or the vendor's security team.</li>
+        <li>Each report carries a reproduction on a pinned version, the root cause and a suggested fix.</li>
+        <li>A product is named here only after its advisory or fix is public. No exploit chain is published while users are exposed.</li>
+      </ul>
+      <p class="security-lede">
+        Merged upstream work is on the <a href="/contributions/">open-source page</a>.
+        To report a problem with this site, see <a href="/.well-known/security.txt">security.txt</a>.
+      </p>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .security-heading {
+    margin: 3rem 0 0.5rem;
+    font-size: clamp(1.25rem, 2.4vw, 1.5rem);
+  }
+  .security-lede {
+    max-width: 46rem;
+    margin-top: 0.75rem;
+    color: var(--text-2);
+    line-height: 1.65;
+  }
+  .security-list {
+    max-width: 46rem;
+    margin: 1rem 0 0;
+    padding-left: 1.2rem;
+    color: var(--text-2);
+    line-height: 1.65;
+  }
+  .security-list li + li {
+    margin-top: 0.5rem;
+  }
+  .disclosure-record h3 {
+    margin: 0 0 0.5rem;
+    font: 500 clamp(1.15rem, 2.2vw, 1.5rem) var(--font-mono);
+    letter-spacing: -0.02em;
+    color: var(--accent);
+    overflow-wrap: anywhere;
+  }
+</style>

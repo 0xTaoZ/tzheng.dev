@@ -1,0 +1,86 @@
+---
+import SectionHeader from "./SectionHeader.astro";
+import { advisories, disclosures, research } from "../../data/disclosures";
+// The CVE card keeps id="disclosure" because the hero links to it.
+const others = advisories.filter((item) => !disclosures.some((d) => d.id === item.id));
+---
+
+<section id="security" class="section">
+  <div class="container">
+    <SectionHeader
+      title="Security research"
+      link={{ href: "/security/", label: "All published reports" }}
+    >
+      <p class="section-lede">{research.summary}</p>
+    </SectionHeader>
+
+    {disclosures.map((item) => (
+      <article id="disclosure" class="disclosure reveal">
+        <div>
+          <h3 class="disclosure-id">{item.id}</h3>
+          <p class="disclosure-product">{item.product}</p>
+        </div>
+        <div>
+          <p class="disclosure-text">{item.summary}</p>
+          <p class="disclosure-status">{item.status}</p>
+        </div>
+      </article>
+    ))}
+
+    <ul class="advisory-list">
+      {others.map((item) => (
+        <li class="reveal">
+          <span class="advisory-id">{item.id}</span>
+          <span class="advisory-product">{item.product}{item.severity && <> · {item.severity}</>}</span>
+          <span class="advisory-text">
+            {item.text}{" "}
+            {item.url && <a href={item.url}>{item.urlLabel} ↗</a>}
+          </span>
+        </li>
+      ))}
+    </ul>
+    <p class="advisory-note">{research.policy}</p>
+  </div>
+</section>
+
+<style>
+  .advisory-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .advisory-list li {
+    display: grid;
+    gap: 0.25rem 3rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--line);
+  }
+  @media (min-width: 800px) {
+    .advisory-list li {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+      align-items: baseline;
+    }
+    .advisory-text {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
+  }
+  .advisory-id {
+    font: 500 1.0625rem var(--font-mono);
+    color: var(--accent);
+    overflow-wrap: anywhere;
+  }
+  .advisory-product {
+    color: var(--text-3);
+    font-size: 0.9375rem;
+  }
+  .advisory-text {
+    color: var(--text-2);
+    line-height: 1.6;
+  }
+  .advisory-note {
+    margin-top: 1rem;
+    color: var(--text-3);
+    font-size: 0.9375rem;
+  }
+</style>
