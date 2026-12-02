@@ -99,6 +99,10 @@
     "en": "Security research",
     "de": "Sicherheitsforschung"
   },
+  "18b504287381": {
+    "en": "Open source contributions",
+    "de": "Open-Source-Beiträge"
+  },
   "d0cc44a9f4af": {
     "en": "<k0/> on <k1/>",
     "de": "<k0/> auf <k1/>"
@@ -1159,9 +1163,9 @@
     "en": "Online course, computer science foundations",
     "de": "Online-Kurs: Grundlagen der Informatik"
   },
-  "5056751b75f6": {
-    "en": "Discovered and reported; CVE assigned and credited by <k0/>. Upstream fix in progress.",
-    "de": "Entdeckt und gemeldet; CVE von <k0/> vergeben und zuerkannt. Upstream-Korrektur in Arbeit."
+  "1ddf68c27edf": {
+    "en": "Pangolin",
+    "de": "Pangolin"
   },
   "93294c99bd98": {
     "en": "<k0/> infrastructure automation · <k1/> stars",
@@ -1223,29 +1227,21 @@
     "en": "<x0><k0/></x0> INI semantic diff <k1/>",
     "de": "<x0><k0/></x0> semantischer INI-Diff <k1/>"
   },
-  "22ece76642e0": {
-    "en": "CLI that flags root use, MFA removal, IAM boundary removal, disabled monitoring and public ingress in <k0/> logs; JSON output, unit-tested rules.",
-    "de": "CLI, die in <k0/>-Logs Root-Nutzung, MFA-Entfernung, Entfernung von IAM-Boundaries, deaktiviertes Monitoring und öffentlichen Ingress markiert; JSON-Ausgabe, Regeln mit Unit-Tests."
+  "827b56a59d7a": {
+    "en": "Rust, Tauri, <k0/>, <k1/>, SQLite",
+    "de": "Rust, Tauri, <k0/>, <k1/>, SQLite"
   },
   "09892a2e9c1a": {
     "en": "Study planner with a topic memory model and recall checks; model grades are bounded and rewards are computed on the server.",
     "de": "Lernplaner mit Gedächtnismodell pro Thema und Abrufprüfungen; Modellbewertungen sind begrenzt, Belohnungen werden auf dem Server berechnet."
   },
-  "09bb3b71e945": {
-    "en": "Course group project reproducing <k0/> on an isolated network, with <k1/> <k2/> beside a patched <k3/> control. In progress.",
-    "de": "Kurs-Gruppenprojekt, das <k0/> in einem isolierten Netzwerk nachstellt, mit <k1/> <k2/> neben einer gepatchten <k3/>-Kontrolle. In Arbeit."
-  },
-  "9ec4c93b36f1": {
-    "en": "Profiles JSON Lines exports for missing versus null fields, type drift, nested paths and high-cardinality IDs.",
-    "de": "Profiliert JSON-Lines-Exporte auf fehlende und null-Felder, Typabweichungen, verschachtelte Pfade und IDs mit hoher Kardinalität."
-  },
   "e09212c7d3ea": {
     "en": "Skills",
     "de": "Kenntnisse"
   },
-  "2b61f574105c": {
-    "en": "<k0/>, <k1/>, C, <k2/>, SQL",
-    "de": "<k0/>, <k1/>, C, <k2/>, SQL"
+  "d88242328ff4": {
+    "en": "<k0/>, Rust, <k1/>, <k2/>, C, SQL",
+    "de": "<k0/>, Rust, <k1/>, <k2/>, C, SQL"
   },
   "603e18c1c92d": {
     "en": "<k0/>, IAM, <k1/>, <k2/>, <k3/>, IOC triage",
@@ -1255,9 +1251,9 @@
     "en": "Tools",
     "de": "Tools"
   },
-  "fbff2c8a5376": {
-    "en": "<k0/>, Git, <k1/>, pytest/unittest, <k2/>, <k3/>, <k4/>",
-    "de": "<k0/>, Git, <k1/>, pytest/unittest, <k2/>, <k3/>, <k4/>"
+  "0ac1526f65fd": {
+    "en": "<k0/>, Git, <k1/>, pytest/unittest, Tauri, <k2/>, <k3/>, <k4/>",
+    "de": "<k0/>, Git, <k1/>, pytest/unittest, Tauri, <k2/>, <k3/>, <k4/>"
   },
   "77459e51c50c": {
     "en": "Spoken",
@@ -1383,8 +1379,32 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "18b504287381": {
-    "en": "Open source contributions",
-    "de": "Open-Source-Beiträge"
+  "6e46f9fb21b6": {
+    "en": "Discovered and reported; CVE assigned and credited by <k0/>.",
+    "de": "Entdeckt und gemeldet; CVE von <k0/> vergeben und zuerkannt."
+  },
+  "3ff712940f0e": {
+    "en": "Credited co-reporter; High (CVSS <k0/>), fixed in <k1/>.",
+    "de": "Als Mitentdecker genannt; Hoch (CVSS <k0/>), behoben in <k1/>."
+  },
+  "2b7ca4b6cd90": {
+    "en": "Reported via HackerOne and verified; fixed in <k0/>.",
+    "de": "Über HackerOne gemeldet und bestätigt; behoben in <k0/>."
+  },
+  "2d4859095354": {
+    "en": " Fixed two Alibaba Cloud checks that passed exposed RDS and ECS resources. <k0/> ",
+    "de": " Zwei Alibaba-Cloud-Checks korrigiert, die exponierte RDS- und ECS-Ressourcen als bestanden meldeten. <k0/> "
+  },
+  "e7f88656ea42": {
+    "en": "Mac app where Claude Code, Codex and Gemini CLI share one git-tracked memory; <k0/> fewer input tokens at <k1/> turns.",
+    "de": "Mac-App: Claude Code, Codex und Gemini CLI teilen ein Git-Gedächtnis; <k0/> weniger Input-Tokens nach <k1/> Runden."
+  },
+  "e0196948e059": {
+    "en": "CLI that flags root use, MFA and IAM boundary removal, disabled monitoring and public ingress in <k0/> logs.",
+    "de": "CLI, das Root-Nutzung, entfernte MFA- und IAM-Grenzen, deaktiviertes Monitoring und öffentlichen Zugriff in <k0/>-Logs meldet."
+  },
+  "3c5ea3ae8c8c": {
+    "en": "Course group project reproducing <k0/> on an isolated network against a patched <k1/> control.",
+    "de": "Gruppenprojekt im Studium: <k0/> in einem isolierten Netz gegen eine gepatchte <k1/>-Kontrolle nachgestellt."
   }
 }

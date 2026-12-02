@@ -1,7 +1,7 @@
 // One source for the résumé: the /resume/ page, the PDF and /resume.md all
 // render from this file. Every contribution line links to its pull request.
 import { mergedPRs, upstreamRepositories, compactNumber } from "../lib/contributions";
-import { disclosures } from "./disclosures";
+import { disclosures, advisories } from "./disclosures";
 
 const month = (date: string) =>
   new Date(`${date}T00:00:00Z`).toLocaleDateString("en", { month: "short", year: "numeric", timeZone: "UTC" });
@@ -45,12 +45,22 @@ export const education = [
   },
 ];
 
-export const security = disclosures.map((item) => ({
-  id: item.id,
-  product: item.product,
-  text: `Discovered and reported; CVE assigned and credited by ${item.assigner}. Upstream fix in progress.`,
-  url: item.url,
-}));
+// Short résumé wording for the public entries on /security/.
+const securityText: Record<string, string> = {
+  "GHSA-8545-x36p-gq22": "Credited co-reporter; High (CVSS 8.5), fixed in 1.27.2.",
+  HackerOne: "Reported via HackerOne and verified; fixed in v1.59.0.",
+};
+export const security = [
+  ...disclosures.map((item) => ({
+    id: item.id,
+    product: item.product,
+    text: `Discovered and reported; CVE assigned and credited by ${item.assigner}.`,
+    url: item.url,
+  })),
+  ...advisories
+    .filter((item) => !disclosures.some((d) => d.id === item.id))
+    .map((item) => ({ id: item.id, product: item.product, text: securityText[item.id] ?? item.text, url: item.url })),
+];
 
 const entry = (name: string, title: string, about: string, points: { text: string; refs: number[] }[]) => ({
   title,
@@ -73,6 +83,7 @@ export const openSource = [
   entry("prowler-cloud/prowler", "Prowler", "Cloud security scanner", [
     { text: "Added a Kubernetes check for Pods mounting hostPath volumes.", refs: [11837] },
     { text: "Stopped 7 ECS checks from reporting PASS when the AWS describe call failed.", refs: [12217] },
+    { text: "Fixed two Alibaba Cloud checks that passed exposed RDS and ECS resources.", refs: [12980, 12982] },
   ]),
 ];
 
@@ -88,10 +99,16 @@ export const otherOpenSource = {
 
 export const projects = [
   {
+    title: "OneBrain Rooms",
+    url: "https://github.com/0xTaoZ/onebrain-rooms",
+    stack: "Rust, Tauri, React, TypeScript, SQLite",
+    text: "Mac app where Claude Code, Codex and Gemini CLI share one git-tracked memory; 80.9% fewer input tokens at 100 turns.",
+  },
+  {
     title: "cloudtrail-quickscan",
     url: "https://github.com/0xTaoZ/cloudtrail-quickscan",
     stack: "Python",
-    text: "CLI that flags root use, MFA removal, IAM boundary removal, disabled monitoring and public ingress in CloudTrail logs; JSON output, unit-tested rules.",
+    text: "CLI that flags root use, MFA and IAM boundary removal, disabled monitoring and public ingress in CloudTrail logs.",
   },
   {
     title: "StudyPulse",
@@ -103,20 +120,14 @@ export const projects = [
     title: "Heartbleed lab",
     url: "https://github.com/0xTaoZ/Heartbleed-CSP-project",
     stack: "Docker, OpenSSL, Python",
-    text: "Course group project reproducing CVE-2014-0160 on an isolated network, with OpenSSL 1.0.1f beside a patched 1.0.1g control. In progress.",
-  },
-  {
-    title: "jsonl-lens",
-    url: "https://github.com/0xTaoZ/jsonl-lens",
-    stack: "Python",
-    text: "Profiles JSON Lines exports for missing versus null fields, type drift, nested paths and high-cardinality IDs.",
+    text: "Course group project reproducing CVE-2014-0160 on an isolated network against a patched OpenSSL control.",
   },
 ];
 
 export const skills = [
-  { label: "Languages", text: "Python, Java, C, TypeScript, SQL" },
+  { label: "Languages", text: "Python, Rust, TypeScript, Java, C, SQL" },
   { label: "Security", text: "AWS CloudTrail, IAM, CloudFormation, Kubernetes, OpenSSH, IOC triage" },
-  { label: "Tools", text: "Linux, Git, GitHub Actions, pytest/unittest, Cloudflare Workers, React, Astro" },
+  { label: "Tools", text: "Linux, Git, GitHub Actions, pytest/unittest, Tauri, Cloudflare Workers, React, Astro" },
   { label: "Spoken", text: "English C1, German C1, Mandarin (native), Hokkien, Japanese A2" },
 ];
 
