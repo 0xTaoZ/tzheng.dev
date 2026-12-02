@@ -95,10 +95,6 @@
     "en": "articles",
     "de": "Artikel"
   },
-  "88478734fb3d": {
-    "en": "OneBrain Rooms",
-    "de": "OneBrain Rooms"
-  },
   "b6312bc88e7d": {
     "en": "Security research",
     "de": "Sicherheitsforschung"
@@ -142,6 +138,26 @@
   "4b4e155ec7ba": {
     "en": "Quick links",
     "de": "Schnellzugriff"
+  },
+  "388c2b7844e7": {
+    "en": "app / download",
+    "de": "App / Download"
+  },
+  "88478734fb3d": {
+    "en": "OneBrain Rooms",
+    "de": "OneBrain Rooms"
+  },
+  "13929ecd8590": {
+    "en": "Coding agents with one shared memory",
+    "de": "Coding-Agents mit einem gemeinsamen Gedächtnis"
+  },
+  "527d8e6854b5": {
+    "en": "security / research",
+    "de": "Sicherheit / Forschung"
+  },
+  "1c54cae0b3a5": {
+    "en": "CVE, advisories and scanner fixes",
+    "de": "CVE, Advisories und Scanner-Fixes"
   },
   "90655a49a523": {
     "en": "open source / PR",
@@ -1367,20 +1383,8 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "388c2b7844e7": {
-    "en": "app / download",
-    "de": "App / Download"
-  },
-  "13929ecd8590": {
-    "en": "Coding agents with one shared memory",
-    "de": "Coding-Agents mit einem gemeinsamen Gedächtnis"
-  },
-  "527d8e6854b5": {
-    "en": "security / research",
-    "de": "Sicherheit / Forschung"
-  },
-  "1c54cae0b3a5": {
-    "en": "CVE, advisories and scanner fixes",
-    "de": "CVE, Advisories und Scanner-Fixes"
+  "18b504287381": {
+    "en": "Open source contributions",
+    "de": "Open-Source-Beiträge"
   }
 }
