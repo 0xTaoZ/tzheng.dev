@@ -78,7 +78,7 @@ button, summary, .btn, .dock a, .sheet-group a { -webkit-user-select: none; user
   body .hero-role { order: 1; margin-top: 1rem; font-size: 1.1875rem; line-height: 1.28; letter-spacing: -.01em; }
   body .hero-actions { order: 2; display: grid; grid-template-columns: 1.5fr 1fr; gap: 8px; margin-top: 1.1rem; }
   body .hero-actions .btn { width: 100%; min-height: 54px; justify-content: center; border-radius: 14px; font-size: 1.0625rem; }
-  body .hero-actions a[href="#projects"] { display: none; }
+  body .hero-actions .hero-secondary { display: none; }
   body .hero-actions .btn-ghost { background: var(--surface-2); color: var(--ink); border-color: transparent; }
   body .hero-icons { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0; }
   body .icon-link { width: 100%; height: var(--tap); display: grid; place-items: center; border-radius: 14px; background: var(--surface-2); color: var(--ink); }

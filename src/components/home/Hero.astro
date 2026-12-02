@@ -49,8 +49,9 @@ const projectList = `${named.slice(0, -1).join(", ")} and ${named.at(-1)}`;
         <div><dt>articles</dt><dd data-roll>{articleCount}</dd></div>
       </dl>
       <div class="hero-actions">
-        <a href="#contributions" class="btn btn-primary">View contributions</a>
-        <a href="#projects" class="btn btn-ghost">View projects</a>
+        <a href="/projects/onebrain/" class="btn btn-primary">OneBrain Rooms</a>
+        <a href="/security/" class="btn btn-ghost hero-secondary">Security research</a>
+        <a href="#contributions" class="btn btn-ghost hero-secondary">Open source</a>
         <a href="/resume/" class="btn btn-ghost">Résumé</a>
         <span class="hero-icons">
           <a href="https://github.com/0xTaoZ" class="icon-link" aria-label="Haitao Zheng on GitHub">
@@ -110,20 +111,20 @@ const projectList = `${named.slice(0, -1).join(", ")} and ${named.at(-1)}`;
     </div>
     <nav class="start-here reveal delay-1" aria-label="Quick links">
       <p class="list-label">Quick links</p>
-      <a href="/projects/cloudtrail-quickscan/">
-        <span class="start-kind">project / tool</span>
-        <span class="start-title">cloudtrail-quickscan</span>
-        <span class="start-meta">AWS logs and detection checks</span>
+      <a href="/projects/onebrain/">
+        <span class="start-kind">app / download</span>
+        <span class="start-title">OneBrain Rooms</span>
+        <span class="start-meta">Coding agents with one shared memory</span>
+      </a>
+      <a href="/security/">
+        <span class="start-kind">security / research</span>
+        <span class="start-title">Security research</span>
+        <span class="start-meta">CVE, advisories and scanner fixes</span>
       </a>
       <a href="/projects/cfn-lint-contribution/">
         <span class="start-kind">open source / PR</span>
         <span class="start-title">cfn-lint contribution</span>
         <span class="start-meta">CloudFormation, {cfnLintCount} merged PRs</span>
-      </a>
-      <a href="/articles/">
-        <span class="start-kind">writing / blog</span>
-        <span class="start-title">Technical articles</span>
-        <span class="start-meta">{articleCount} notes, archived by month</span>
       </a>
     </nav>
   </div>

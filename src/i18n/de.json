@@ -95,13 +95,13 @@
     "en": "articles",
     "de": "Artikel"
   },
-  "1296aab4d123": {
-    "en": "View contributions",
-    "de": "Beiträge anzeigen"
+  "88478734fb3d": {
+    "en": "OneBrain Rooms",
+    "de": "OneBrain Rooms"
   },
-  "f2187c881ccd": {
-    "en": "View projects",
-    "de": "Projekte anzeigen"
+  "b6312bc88e7d": {
+    "en": "Security research",
+    "de": "Sicherheitsforschung"
   },
   "d0cc44a9f4af": {
     "en": "<k0/> on <k1/>",
@@ -143,14 +143,6 @@
     "en": "Quick links",
     "de": "Schnellzugriff"
   },
-  "b86fbdd810e3": {
-    "en": "project / tool",
-    "de": "Projekt / Tool"
-  },
-  "edb1f7a20945": {
-    "en": "AWS logs and detection checks",
-    "de": "AWS-Logs und Erkennungsprüfungen"
-  },
   "90655a49a523": {
     "en": "open source / PR",
     "de": "Open Source / PR"
@@ -163,25 +155,17 @@
     "en": "<k0/>, <k1/> merged PRs",
     "de": "<k0/>, <k1/> gemergte PRs"
   },
-  "5e3c8cce82f2": {
-    "en": "writing / blog",
-    "de": "Texte / Blog"
-  },
-  "1d1071088626": {
-    "en": "Technical articles",
-    "de": "Fachartikel"
-  },
-  "62966c2d4a41": {
-    "en": "<k0/> notes, archived by month",
-    "de": "<k0/> Beiträge, nach Monaten archiviert"
-  },
   "e22c63b74601": {
     "en": " OneBrain Rooms, a Mac app where coding agents share one memory. Below it, command-line tools for log and host review and a <k0/> lab from a course project. ",
     "de": " OneBrain Rooms, eine Mac-App, in der Coding-Agents ein gemeinsames Gedächtnis teilen. Darunter Kommandozeilen-Tools für die Auswertung von Logs und Hosts sowie ein <k0/>-Labor aus einem Kursprojekt. "
   },
-  "88478734fb3d": {
-    "en": "OneBrain Rooms",
-    "de": "OneBrain Rooms"
+  "8f884d6af2e0": {
+    "en": "OneBrain Rooms in <k0/> seconds: Claude builds a login feature, Codex reviews it, Gemini records the decision, and DeepSeek joins late and answers from the shared memory instead of rereading the thread.",
+    "de": "OneBrain Rooms in <k0/> Sekunden: Claude baut eine Login-Funktion, Codex prüft sie, Gemini hält die Entscheidung fest, und DeepSeek kommt später dazu und antwortet aus dem gemeinsamen Gedächtnis, statt den ganzen Verlauf neu zu lesen."
+  },
+  "d687c6bd8a0d": {
+    "en": "<k0/> seconds: Claude builds, Codex reviews, Gemini records the decision, and an agent that joins late answers from the shared memory. Turn on sound in the player.",
+    "de": "<k0/> Sekunden: Claude baut, Codex prüft, Gemini hält die Entscheidung fest, und ein später hinzugekommener Agent antwortet aus dem gemeinsamen Gedächtnis. Ton im Player einschalten."
   },
   "cd60b76ada12": {
     "en": "Desktop app for coding agents",
@@ -382,10 +366,6 @@
   "403b21693efa": {
     "en": "All projects",
     "de": "Alle Projekte"
-  },
-  "b6312bc88e7d": {
-    "en": "Security research",
-    "de": "Sicherheitsforschung"
   },
   "40e1fb4e586f": {
     "en": "Security reports to five open-source projects through <k0/> private security advisories, HackerOne and vendor security teams.",
@@ -1387,12 +1367,20 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "8f884d6af2e0": {
-    "en": "OneBrain Rooms in <k0/> seconds: Claude builds a login feature, Codex reviews it, Gemini records the decision, and DeepSeek joins late and answers from the shared memory instead of rereading the thread.",
-    "de": "OneBrain Rooms in <k0/> Sekunden: Claude baut eine Login-Funktion, Codex prüft sie, Gemini hält die Entscheidung fest, und DeepSeek kommt später dazu und antwortet aus dem gemeinsamen Gedächtnis, statt den ganzen Verlauf neu zu lesen."
+  "388c2b7844e7": {
+    "en": "app / download",
+    "de": "App / Download"
   },
-  "d687c6bd8a0d": {
-    "en": "<k0/> seconds: Claude builds, Codex reviews, Gemini records the decision, and an agent that joins late answers from the shared memory. Turn on sound in the player.",
-    "de": "<k0/> Sekunden: Claude baut, Codex prüft, Gemini hält die Entscheidung fest, und ein später hinzugekommener Agent antwortet aus dem gemeinsamen Gedächtnis. Ton im Player einschalten."
+  "13929ecd8590": {
+    "en": "Coding agents with one shared memory",
+    "de": "Coding-Agents mit einem gemeinsamen Gedächtnis"
+  },
+  "527d8e6854b5": {
+    "en": "security / research",
+    "de": "Sicherheit / Forschung"
+  },
+  "1c54cae0b3a5": {
+    "en": "CVE, advisories and scanner fixes",
+    "de": "CVE, Advisories und Scanner-Fixes"
   }
 }
