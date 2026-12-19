@@ -3,10 +3,6 @@
     "en": "<k0/> (郑海涛) | Cyber Security &amp; Open Source",
     "de": "<k0/> (郑海涛) | Cybersicherheit &amp; Open Source"
   },
-  "81b65c0f30ba": {
-    "en": "<k0/> (<k1/>), <k2/> student at <k3/>, Germany. <k4/> merged PRs to <k5/>, <k6/>, <k7/> and <k8/>; credited with <k9/>.",
-    "de": "<k0/> (<k1/>) studiert <k2/> an der <k3/>. <k4/> gemergte PRs in <k5/>, <k6/>, <k7/> und <k8/>; Entdeckung von <k9/>."
-  },
   "a96d90e1995d": {
     "en": "<k0/>: articles",
     "de": "<k0/>: Artikel"
@@ -74,10 +70,6 @@
   "d92035b73f50": {
     "en": " Blue team and cloud security, systems and infrastructure engineering ",
     "de": " Blue Team und Cloud-Sicherheit, System- und Infrastrukturtechnik "
-  },
-  "ba6e261dbca4": {
-    "en": " <k0/> student at <x0><k1/></x0> in Bonn, Germany. I build small, explainable security tools and send fixes upstream to the projects I use, among them <k2/>, <k3/>, <k4/> and <k5/>. <k6/> credited me with discovering <x1><k7/></x1> in <k8/>. ",
-    "de": " Ich studiere <k0/> an der <x0><k1/></x0> in Bonn. Ich entwickle kleine, nachvollziehbare Sicherheitstools und schicke Korrekturen an die Projekte zurück, die ich selbst nutze, darunter <k2/>, <k3/>, <k4/> und <k5/>. <k6/> hat mir die Entdeckung von <x1><k7/></x1> in <k8/> zuerkannt. "
   },
   "159bb7c016de": {
     "en": "merged PRs",
@@ -387,10 +379,6 @@
     "en": "All projects",
     "de": "Alle Projekte"
   },
-  "40e1fb4e586f": {
-    "en": "Security reports to five open-source projects through <k0/> private security advisories, HackerOne and vendor security teams.",
-    "de": "Sicherheitsmeldungen an fünf Open-Source-Projekte über private Sicherheitshinweise auf <k0/>, HackerOne und die Sicherheitsteams der Hersteller."
-  },
   "eb71884f4ed9": {
     "en": " All published reports ",
     "de": " Alle veröffentlichten Meldungen "
@@ -402,14 +390,6 @@
   "944150b41155": {
     "en": "Upstream fix in progress. Technical details will follow the public advisory.",
     "de": "Upstream-Korrektur in Arbeit. Technische Details folgen mit dem öffentlichen Advisory."
-  },
-  "df91c64c9d6c": {
-    "en": "Pangolin · High, CVSS <k0/>",
-    "de": "Pangolin · Hoch, CVSS <k0/>"
-  },
-  "943a9c13321f": {
-    "en": " A domain-attached redirect answered on another organization's host and on the dashboard host. Fixed in Pangolin <k0/>. <x0>Read the advisory ↗</x0> ",
-    "de": " Eine an eine Domain gebundene Weiterleitung antwortete auf dem Host einer anderen Organisation und auf dem Dashboard-Host. Behoben in Pangolin <k0/>. <x0>Zum Advisory ↗</x0> "
   },
   "1be68133bbf1": {
     "en": "HackerOne",
@@ -1233,7 +1213,7 @@
   },
   "09892a2e9c1a": {
     "en": "Study planner with a topic memory model and recall checks; model grades are bounded and rewards are computed on the server.",
-    "de": "Lernplaner mit Gedächtnismodell pro Thema und Abrufprüfungen; Modellbewertungen sind begrenzt, Belohnungen werden auf dem Server berechnet."
+    "de": "Lernplaner mit Gedächtnismodell pro Thema und Abrufprüfungen; Modellbewertungen begrenzt, Belohnungen serverseitig berechnet."
   },
   "e09212c7d3ea": {
     "en": "Skills",
@@ -1383,10 +1363,6 @@
     "en": "Discovered and reported; CVE assigned and credited by <k0/>.",
     "de": "Entdeckt und gemeldet; CVE von <k0/> vergeben und zuerkannt."
   },
-  "3ff712940f0e": {
-    "en": "Credited co-reporter; High (CVSS <k0/>), fixed in <k1/>.",
-    "de": "Als Mitentdecker genannt; Hoch (CVSS <k0/>), behoben in <k1/>."
-  },
   "2b7ca4b6cd90": {
     "en": "Reported via HackerOne and verified; fixed in <k0/>.",
     "de": "Über HackerOne gemeldet und bestätigt; behoben in <k0/>."
@@ -1406,5 +1382,41 @@
   "3c5ea3ae8c8c": {
     "en": "Course group project reproducing <k0/> on an isolated network against a patched <k1/> control.",
     "de": "Gruppenprojekt im Studium: <k0/> in einem isolierten Netz gegen eine gepatchte <k1/>-Kontrolle nachgestellt."
+  },
+  "7b87cfd58250": {
+    "en": "<k0/> · High, CVSS <k1/>",
+    "de": "<k0/> · Hoch, CVSS <k1/>"
+  },
+  "df91c64c9d6c": {
+    "en": "Pangolin · High, CVSS <k0/>",
+    "de": "Pangolin · Hoch, CVSS <k0/>"
+  },
+  "c3c412a8adbf": {
+    "en": "<k0/> (<k1/>), <k2/> student at <k3/>, Germany. <k4/> merged PRs to <k5/>, <k6/>, <k7/> and <k8/>; credited with three CVEs, two rated High.",
+    "de": "<k0/> (<k1/>) studiert <k2/> an der <k3/>. <k4/> gemergte PRs in <k5/>, <k6/>, <k7/> und <k8/>; drei zuerkannte CVEs, zwei davon mit Schweregrad Hoch."
+  },
+  "3a7b340b5b56": {
+    "en": " <k0/> student at <x0><k1/></x0> in Bonn, Germany. I build small, explainable security tools and send fixes upstream to the projects I use, among them <k2/>, <k3/>, <k4/> and <k5/>. <k6/> credited me with discovering <x1><k7/></x1> in <k8/>, and VulnCheck credited me with two High-severity CVEs in Pangolin and <k9/>. ",
+    "de": " Ich studiere <k0/> an der <x0><k1/></x0> in Bonn. Ich entwickle kleine, nachvollziehbare Sicherheitstools und schicke Korrekturen an die Projekte zurück, die ich selbst nutze, darunter <k2/>, <k3/>, <k4/> und <k5/>. <k6/> hat mir die Entdeckung von <x1><k7/></x1> in <k8/> zuerkannt, und VulnCheck hat mir zwei CVEs mit Schweregrad Hoch in Pangolin und <k9/> zuerkannt. "
+  },
+  "a17ecb474e02": {
+    "en": "Three credited CVEs, two rated High (CVSS <k0/> and <k1/>), from vulnerability reports to open-source projects through <k2/> private security advisories, HackerOne, CNAs and vendor security teams.",
+    "de": "Drei zuerkannte CVEs, zwei davon mit Schweregrad Hoch (CVSS <k0/> und <k1/>), aus Schwachstellenmeldungen an Open-Source-Projekte über private Sicherheitshinweise auf <k2/>, HackerOne, CNAs und die Sicherheitsteams der Hersteller."
+  },
+  "0c1b8c3024de": {
+    "en": " Incorrect authorization: a redirect attached to one organization's domain also answered on other organizations' hosts and on the dashboard host. CVE assigned by VulnCheck; fixed in Pangolin <k0/>. <x0>CVE record ↗</x0> · <x1>VulnCheck advisory ↗</x1> ",
+    "de": " Fehlerhafte Autorisierung: Eine an die Domain einer Organisation gebundene Weiterleitung antwortete auch auf den Hosts anderer Organisationen und auf dem Dashboard-Host. CVE von VulnCheck vergeben; behoben in Pangolin <k0/>. <x0>CVE-Eintrag ↗</x0> · <x1>VulnCheck-Advisory ↗</x1> "
+  },
+  "bf5d29c947b9": {
+    "en": " Missing authorization on the Lighthouse AI configuration endpoints of the <k0/> cloud security platform, versions <k1/> through <k2/>. CVE assigned by VulnCheck. <x0>CVE record ↗</x0> ",
+    "de": " Fehlende Autorisierung an den Konfigurations-Endpunkten von Lighthouse AI in der Cloud-Security-Plattform <k0/>, Versionen <k1/> bis <k2/>. CVE von VulnCheck vergeben. <x0>CVE-Eintrag ↗</x0> "
+  },
+  "73deacc291bf": {
+    "en": "CVE assigned and credited by VulnCheck; High (CVSS <k0/>) incorrect authorization, fixed in <k1/>.",
+    "de": "CVE von VulnCheck zuerkannt; Hoch (CVSS <k0/>), fehlerhafte Autorisierung, behoben in <k1/>."
+  },
+  "7610bdebebdb": {
+    "en": "CVE assigned and credited by VulnCheck; High (CVSS <k0/>) missing authorization in <k1/> to <k2/>.",
+    "de": "CVE von VulnCheck zuerkannt; Hoch (CVSS <k0/>), fehlende Autorisierung in <k1/> bis <k2/>."
   }
 }

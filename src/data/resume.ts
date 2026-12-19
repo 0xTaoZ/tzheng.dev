@@ -47,7 +47,8 @@ export const education = [
 
 // Short résumé wording for the public entries on /security/.
 const securityText: Record<string, string> = {
-  "GHSA-8545-x36p-gq22": "Credited co-reporter; High (CVSS 8.5), fixed in 1.27.2.",
+  "CVE-2026-155668": "CVE assigned and credited by VulnCheck; High (CVSS 8.5) incorrect authorization, fixed in 1.27.2.",
+  "CVE-2026-155368": "CVE assigned and credited by VulnCheck; High (CVSS 7.6) missing authorization in 5.8.0 to 5.55.0.",
   HackerOne: "Reported via HackerOne and verified; fixed in v1.59.0.",
 };
 export const security = [
@@ -59,7 +60,7 @@ export const security = [
   })),
   ...advisories
     .filter((item) => !disclosures.some((d) => d.id === item.id))
-    .map((item) => ({ id: item.id, product: item.product, text: securityText[item.id] ?? item.text, url: item.url })),
+    .map((item) => ({ id: item.id, product: item.product, text: securityText[item.id] ?? item.text, url: item.links[0]?.href })),
 ];
 
 const entry = (name: string, title: string, about: string, points: { text: string; refs: number[] }[]) => ({

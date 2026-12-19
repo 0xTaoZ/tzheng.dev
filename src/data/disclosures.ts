@@ -19,14 +19,14 @@ export const disclosures = [
 // archive before each change (last checked 2026-12-02).
 export const research = {
   summary:
-    "Security reports to five open-source projects through GitHub private security advisories, HackerOne and vendor security teams.",
+    "Three credited CVEs, two rated High (CVSS 8.5 and 7.6), from vulnerability reports to open-source projects through GitHub private security advisories, HackerOne, CNAs and vendor security teams.",
   policy:
     "Further reports are in coordinated disclosure. Products are named only after their advisories are public.",
 };
 
 // Named entries for /security/. Each one is public: a published advisory, a
 // CVE assigned with credit, or a released fix. Severity appears only when the
-// vendor published it.
+// vendor or the assigning CNA published it.
 export const advisories = [
   {
     id: "CVE-2026-120829",
@@ -34,17 +34,29 @@ export const advisories = [
     role: "Credited reporter",
     text: "Assigned by Red Hat Product Security, which credited me with the discovery. Technical details follow the public advisory.",
     severity: undefined as string | undefined,
-    url: undefined as string | undefined,
-    urlLabel: undefined as string | undefined,
+    links: [] as { href: string; label: string }[],
   },
   {
-    id: "GHSA-8545-x36p-gq22",
+    id: "CVE-2026-155668",
     product: "Pangolin",
-    role: "Credited co-reporter",
-    text: "A domain-attached redirect answered on another organization's host and on the dashboard host. Fixed in Pangolin 1.27.2.",
+    role: "Credited researcher",
+    text: "Incorrect authorization: a redirect attached to one organization's domain also answered on other organizations' hosts and on the dashboard host. CVE assigned by VulnCheck; fixed in Pangolin 1.27.2.",
     severity: "High, CVSS 8.5",
-    url: "https://github.com/fosrl/pangolin/security/advisories/GHSA-8545-x36p-gq22",
-    urlLabel: "Read the advisory",
+    links: [
+      { href: "https://www.cve.org/CVERecord?id=CVE-2026-155668", label: "CVE record" },
+      {
+        href: "https://www.vulncheck.com/advisories/pangolin-1.25.0-rc.0-before-1.27.2-incorrect-authorization-via-redirect-hostname",
+        label: "VulnCheck advisory",
+      },
+    ],
+  },
+  {
+    id: "CVE-2026-155368",
+    product: "Prowler",
+    role: "Credited researcher",
+    text: "Missing authorization on the Lighthouse AI configuration endpoints of the Prowler cloud security platform, versions 5.8.0 through 5.55.0. CVE assigned by VulnCheck.",
+    severity: "High, CVSS 7.6",
+    links: [{ href: "https://www.cve.org/CVERecord?id=CVE-2026-155368", label: "CVE record" }],
   },
   {
     id: "HackerOne",
@@ -52,8 +64,7 @@ export const advisories = [
     role: "Reporter",
     text: "Reported through HackerOne and verified by the program. The fix shipped in cfn-lint v1.59.0.",
     severity: undefined as string | undefined,
-    url: "https://github.com/aws-cloudformation/cfn-lint/releases/tag/v1.59.0",
-    urlLabel: "cfn-lint v1.59.0",
+    links: [{ href: "https://github.com/aws-cloudformation/cfn-lint/releases/tag/v1.59.0", label: "cfn-lint v1.59.0" }],
   },
 ];
 

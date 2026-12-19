@@ -34,7 +34,7 @@ const others = advisories.filter((item) => !disclosures.some((d) => d.id === ite
           <span class="advisory-product">{item.product}{item.severity && <> · {item.severity}</>}</span>
           <span class="advisory-text">
             {item.text}{" "}
-            {item.url && <a href={item.url}>{item.urlLabel} ↗</a>}
+            {item.links.map((link, i) => <>{i > 0 && " · "}<a href={link.href}>{link.label} ↗</a></>)}
           </span>
         </li>
       ))}
