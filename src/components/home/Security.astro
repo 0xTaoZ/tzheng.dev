@@ -14,8 +14,8 @@ const others = advisories.filter((item) => !disclosures.some((d) => d.id === ite
       <p class="section-lede">{research.summary}</p>
     </SectionHeader>
 
-    {disclosures.map((item) => (
-      <article id="disclosure" class="disclosure reveal">
+    {disclosures.map((item, index) => (
+      <article id={index === 0 ? "disclosure" : undefined} class="disclosure reveal">
         <div>
           <h3 class="disclosure-id">{item.id}</h3>
           <p class="disclosure-product">{item.product}</p>

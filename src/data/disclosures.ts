@@ -11,6 +11,15 @@ export const disclosures = [
     status: "Upstream fix in progress. Technical details will follow the public advisory.",
     url: undefined as string | undefined,
   },
+  {
+    id: "CVE-2026-147552",
+    product: "Ansible",
+    assigner: "Red Hat Product Security",
+    summary:
+      "My second Ansible finding: reported to Red Hat Product Security, which assigned a second CVE and credited me with the discovery.",
+    status: "Upstream fix in progress. Technical details will follow the public advisory.",
+    url: undefined as string | undefined,
+  },
 ];
 
 // Unpublished reports are counted, never named, here or in comments: this file
@@ -19,7 +28,7 @@ export const disclosures = [
 // archive before each change (last checked 2026-12-02).
 export const research = {
   summary:
-    "Three credited CVEs, two rated High (CVSS 8.5 and 7.6), from vulnerability reports to open-source projects through GitHub private security advisories, HackerOne, CNAs and vendor security teams.",
+    "Four credited CVEs across Ansible, Pangolin and Prowler, two rated High (CVSS 8.5 and 7.6), from vulnerability reports to open-source projects through GitHub private security advisories, HackerOne, CNAs and vendor security teams.",
   policy:
     "Further reports are in coordinated disclosure. Products are named only after their advisories are public.",
 };
@@ -33,6 +42,14 @@ export const advisories = [
     product: "Ansible",
     role: "Credited reporter",
     text: "Assigned by Red Hat Product Security, which credited me with the discovery. Technical details follow the public advisory.",
+    severity: undefined as string | undefined,
+    links: [] as { href: string; label: string }[],
+  },
+  {
+    id: "CVE-2026-147552",
+    product: "Ansible",
+    role: "Credited reporter",
+    text: "A second CVE in Ansible, assigned by Red Hat Product Security with credit for the discovery. Technical details follow the public advisory.",
     severity: undefined as string | undefined,
     links: [] as { href: string; label: string }[],
   },

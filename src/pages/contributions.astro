@@ -66,8 +66,8 @@ const schema = {
 
     <ContributionBoard />
 
-    {disclosures.map((item) => (
-      <section id="disclosure" class="disclosure-record">
+    {disclosures.map((item, index) => (
+      <section id={index === 0 ? "disclosure" : undefined} class="disclosure-record">
         <h2>{item.id}</h2>
         <p>{item.product}. {item.summary}</p>
         <p>{item.status}</p>

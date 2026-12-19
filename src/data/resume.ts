@@ -52,12 +52,13 @@ const securityText: Record<string, string> = {
   HackerOne: "Reported via HackerOne and verified; fixed in v1.59.0.",
 };
 export const security = [
-  ...disclosures.map((item) => ({
-    id: item.id,
-    product: item.product,
-    text: `Discovered and reported; CVE assigned and credited by ${item.assigner}.`,
-    url: item.url,
-  })),
+  // Both Red Hat CVEs share one row so the résumé stays on one page.
+  {
+    id: disclosures.map((item) => item.id).join(" · "),
+    product: disclosures[0].product,
+    text: `Discovered and reported; both CVEs assigned and credited by ${disclosures[0].assigner}.`,
+    url: disclosures[0].url,
+  },
   ...advisories
     .filter((item) => !disclosures.some((d) => d.id === item.id))
     .map((item) => ({ id: item.id, product: item.product, text: securityText[item.id] ?? item.text, url: item.links[0]?.href })),

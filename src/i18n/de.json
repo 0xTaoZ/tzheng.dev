@@ -1359,10 +1359,6 @@
     "en": " I work in English and German, speak Mandarin and Hokkien, and have basic Japanese. ",
     "de": " Ich arbeite auf Englisch und Deutsch, spreche Mandarin und Hokkien und verfüge über Grundkenntnisse in Japanisch. "
   },
-  "6e46f9fb21b6": {
-    "en": "Discovered and reported; CVE assigned and credited by <k0/>.",
-    "de": "Entdeckt und gemeldet; CVE von <k0/> vergeben und zuerkannt."
-  },
   "2b7ca4b6cd90": {
     "en": "Reported via HackerOne and verified; fixed in <k0/>.",
     "de": "Über HackerOne gemeldet und bestätigt; behoben in <k0/>."
@@ -1391,18 +1387,6 @@
     "en": "Pangolin · High, CVSS <k0/>",
     "de": "Pangolin · Hoch, CVSS <k0/>"
   },
-  "c3c412a8adbf": {
-    "en": "<k0/> (<k1/>), <k2/> student at <k3/>, Germany. <k4/> merged PRs to <k5/>, <k6/>, <k7/> and <k8/>; credited with three CVEs, two rated High.",
-    "de": "<k0/> (<k1/>) studiert <k2/> an der <k3/>. <k4/> gemergte PRs in <k5/>, <k6/>, <k7/> und <k8/>; drei zuerkannte CVEs, zwei davon mit Schweregrad Hoch."
-  },
-  "3a7b340b5b56": {
-    "en": " <k0/> student at <x0><k1/></x0> in Bonn, Germany. I build small, explainable security tools and send fixes upstream to the projects I use, among them <k2/>, <k3/>, <k4/> and <k5/>. <k6/> credited me with discovering <x1><k7/></x1> in <k8/>, and VulnCheck credited me with two High-severity CVEs in Pangolin and <k9/>. ",
-    "de": " Ich studiere <k0/> an der <x0><k1/></x0> in Bonn. Ich entwickle kleine, nachvollziehbare Sicherheitstools und schicke Korrekturen an die Projekte zurück, die ich selbst nutze, darunter <k2/>, <k3/>, <k4/> und <k5/>. <k6/> hat mir die Entdeckung von <x1><k7/></x1> in <k8/> zuerkannt, und VulnCheck hat mir zwei CVEs mit Schweregrad Hoch in Pangolin und <k9/> zuerkannt. "
-  },
-  "a17ecb474e02": {
-    "en": "Three credited CVEs, two rated High (CVSS <k0/> and <k1/>), from vulnerability reports to open-source projects through <k2/> private security advisories, HackerOne, CNAs and vendor security teams.",
-    "de": "Drei zuerkannte CVEs, zwei davon mit Schweregrad Hoch (CVSS <k0/> und <k1/>), aus Schwachstellenmeldungen an Open-Source-Projekte über private Sicherheitshinweise auf <k2/>, HackerOne, CNAs und die Sicherheitsteams der Hersteller."
-  },
   "0c1b8c3024de": {
     "en": " Incorrect authorization: a redirect attached to one organization's domain also answered on other organizations' hosts and on the dashboard host. CVE assigned by VulnCheck; fixed in Pangolin <k0/>. <x0>CVE record ↗</x0> · <x1>VulnCheck advisory ↗</x1> ",
     "de": " Fehlerhafte Autorisierung: Eine an die Domain einer Organisation gebundene Weiterleitung antwortete auch auf den Hosts anderer Organisationen und auf dem Dashboard-Host. CVE von VulnCheck vergeben; behoben in Pangolin <k0/>. <x0>CVE-Eintrag ↗</x0> · <x1>VulnCheck-Advisory ↗</x1> "
@@ -1418,5 +1402,25 @@
   "7610bdebebdb": {
     "en": "CVE assigned and credited by VulnCheck; High (CVSS <k0/>) missing authorization in <k1/> to <k2/>.",
     "de": "CVE von VulnCheck zuerkannt; Hoch (CVSS <k0/>), fehlende Autorisierung in <k1/> bis <k2/>."
+  },
+  "01927df6d127": {
+    "en": "<k0/> (<k1/>), <k2/> student at <k3/>, Germany. <k4/> merged PRs to <k5/>, <k6/>, <k7/> and <k8/>; credited with four CVEs, two rated High.",
+    "de": "<k0/> (<k1/>) studiert <k2/> an der <k3/>. <k4/> gemergte PRs in <k5/>, <k6/>, <k7/> und <k8/>; vier zuerkannte CVEs, zwei davon mit Schweregrad Hoch."
+  },
+  "861a106c0319": {
+    "en": " <k0/> student at <x0><k1/></x0> in Bonn, Germany. I build small, explainable security tools and send fixes upstream to the projects I use, among them <k2/>, <k3/>, <k4/> and <k5/>. <k6/> credited me with discovering <x1><k7/></x1> and <k8/> in <k9/>, and VulnCheck credited me with two High-severity CVEs in Pangolin and <k10/>. ",
+    "de": " Ich studiere <k0/> an der <x0><k1/></x0> in Bonn. Ich entwickle kleine, nachvollziehbare Sicherheitstools und schicke Korrekturen an die Projekte zurück, die ich selbst nutze, darunter <k2/>, <k3/>, <k4/> und <k5/>. <k6/> hat mir die Entdeckung von <x1><k7/></x1> und <k8/> in <k9/> zuerkannt, und VulnCheck hat mir zwei CVEs mit Schweregrad Hoch in Pangolin und <k10/> zuerkannt. "
+  },
+  "9c366d253203": {
+    "en": "Four credited CVEs across <k0/>, Pangolin and <k1/>, two rated High (CVSS <k2/> and <k3/>), from vulnerability reports to open-source projects through <k4/> private security advisories, HackerOne, CNAs and vendor security teams.",
+    "de": "Vier zuerkannte CVEs in <k0/>, Pangolin und <k1/>, zwei davon mit Schweregrad Hoch (CVSS <k2/> und <k3/>), aus Schwachstellenmeldungen an Open-Source-Projekte über private Sicherheitshinweise auf <k4/>, HackerOne, CNAs und die Sicherheitsteams der Hersteller."
+  },
+  "688f16eae387": {
+    "en": "My second <k0/> finding: reported to <k1/>, which assigned a second CVE and credited me with the discovery.",
+    "de": "Mein zweiter Fund in <k0/>: an <k1/> gemeldet, das eine zweite CVE vergeben und mir die Entdeckung zuerkannt hat."
+  },
+  "447e4bf0bfe0": {
+    "en": "Discovered and reported; both CVEs assigned and credited by <k0/>.",
+    "de": "Entdeckt und gemeldet; beide CVEs von <k0/> zuerkannt."
   }
 }
